@@ -1,0 +1,2836 @@
+{
+  "scope": "Finite algebraic checks only. No inference about concentration or asymptotic sample counts.",
+  "basis": "Deterministic Fourier matrix with left row phases exp(i sqrt(2) j^2).",
+  "weights": "All nonidentity labels, r_a = min(1,n q^(2|a|)/D), R = sum r_a.",
+  "budgets": "1, ceil(D/q^3) if k>1, ceil(2D/q^(2k)). For k=1 all labels have weight one.",
+  "gamma": "W Gamma W from Lie derivatives versus weighted column Gram average minus overlap correction, W=diag(sqrt(r)).",
+  "caution": "All-saturated examples are algebraic controls with large R/D. Small deviations from m2 diag(r) are not required.",
+  "tolerance": 2e-11,
+  "block_cases": 40,
+  "gamma_cases": 110,
+  "mixed_cases": 10,
+  "largest_absolute_residual": 7.105427357601002e-15,
+  "largest_weighted_gamma_deviation": 3.0000000000000036,
+  "grid": [
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.1,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.015,
+      "R_over_D": 0.0075,
+      "choi_norm": 0.0075000000000000015,
+      "transposed_norm": 0.005000000000000002,
+      "residuals": {
+        "diagonal_sum": 8.673617379884035e-19,
+        "left_variance": 2.0328790734103208e-20,
+        "right_variance": 2.0328790734103208e-20,
+        "frame_identity": 1.734723475976807e-18,
+        "choi_norm": 1.734723475976807e-18,
+        "transposed_blocks_squared": 2.541098841762901e-21,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 8.674504127474216e-19,
+            "column_gram": 1.7347594505092376e-18,
+            "weighted_first": 1.734723475976807e-18,
+            "weighted_second": 8.674504127474216e-19,
+            "gamma_decomposition": 2.6020852139652106e-18
+          },
+          "largest_column_gram_deviation": 0.005000000000000002,
+          "weighted_gamma_deviation": 0.004999999999999999,
+          "correction_norm": 0.0049999999999999975
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 1.0836021737805383e-19,
+            "column_gram": 1.734793847148376e-18,
+            "weighted_first": 8.673617379884035e-19,
+            "weighted_second": 4.338028746422672e-19,
+            "gamma_decomposition": 8.673617379884035e-19
+          },
+          "largest_column_gram_deviation": 0.005000000000000002,
+          "weighted_gamma_deviation": 0.0025,
+          "correction_norm": 0.0025000000000000005
+        }
+      ],
+      "largest_absolute_residual": 4.115102260281079e-18
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.1,
+      "n": 400,
+      "regime": "all_saturated",
+      "number_saturated": 3,
+      "R": 3.0,
+      "R_over_D": 1.5,
+      "choi_norm": 1.5000000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.1102230246251565e-16,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.1110928150218604e-16,
+            "column_gram": 2.220540236349078e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.006461022976818e-16,
+            "gamma_decomposition": 3.677613769070831e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 0.9999999999999997
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 2.0575511301405396e-18,
+            "column_gram": 2.2229411049857036e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 5.554927027128907e-17,
+            "gamma_decomposition": 2.7755575615628914e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 0.5,
+          "correction_norm": 0.4999999999999998
+        }
+      ],
+      "largest_absolute_residual": 6.661338147750939e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.25,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.09375,
+      "R_over_D": 0.046875,
+      "choi_norm": 0.046875,
+      "transposed_norm": 0.03125,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 0.0,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 3.469448172044705e-18,
+            "column_gram": 6.939188238590869e-18,
+            "weighted_first": 3.469446951953614e-18,
+            "weighted_second": 1.1926259390852958e-18,
+            "gamma_decomposition": 3.469446951953614e-18
+          },
+          "largest_column_gram_deviation": 0.03125,
+          "weighted_gamma_deviation": 0.03125,
+          "correction_norm": 0.03125
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 3.495491120430843e-19,
+            "column_gram": 6.946690953080324e-18,
+            "weighted_first": 1.796364976791478e-19,
+            "weighted_second": 1.7359146959777836e-18,
+            "gamma_decomposition": 1.7347234759768069e-18
+          },
+          "largest_column_gram_deviation": 0.03125,
+          "weighted_gamma_deviation": 0.015625,
+          "correction_norm": 0.015624999999999997
+        }
+      ],
+      "largest_absolute_residual": 6.946690953080324e-18
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.25,
+      "n": 64,
+      "regime": "all_saturated",
+      "number_saturated": 3,
+      "R": 3.0,
+      "R_over_D": 1.5,
+      "choi_norm": 1.5000000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.1102230246251565e-16,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.1110928150218604e-16,
+            "column_gram": 2.220540236349078e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.006461022976818e-16,
+            "gamma_decomposition": 3.677613769070831e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 0.9999999999999997
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 2.0575511301405396e-18,
+            "column_gram": 2.2229411049857036e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 5.554927027128907e-17,
+            "gamma_decomposition": 2.7755575615628914e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 0.5,
+          "correction_norm": 0.4999999999999998
+        }
+      ],
+      "largest_absolute_residual": 6.661338147750939e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.5,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.375,
+      "R_over_D": 0.1875,
+      "choi_norm": 0.1875,
+      "transposed_norm": 0.125,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 0.0,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.387779268817882e-17,
+            "column_gram": 2.7756752954363475e-17,
+            "weighted_first": 1.3877787807814457e-17,
+            "weighted_second": 4.770503756341183e-18,
+            "gamma_decomposition": 1.3877787807814457e-17
+          },
+          "largest_column_gram_deviation": 0.125,
+          "weighted_gamma_deviation": 0.125,
+          "correction_norm": 0.125
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 1.3981964481723371e-18,
+            "column_gram": 2.7786763812321294e-17,
+            "weighted_first": 7.185459907165912e-19,
+            "weighted_second": 6.943658783911134e-18,
+            "gamma_decomposition": 6.9388939039072276e-18
+          },
+          "largest_column_gram_deviation": 0.125,
+          "weighted_gamma_deviation": 0.0625,
+          "correction_norm": 0.062499999999999986
+        }
+      ],
+      "largest_absolute_residual": 2.7786763812321294e-17
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.5,
+      "n": 16,
+      "regime": "all_saturated",
+      "number_saturated": 3,
+      "R": 3.0,
+      "R_over_D": 1.5,
+      "choi_norm": 1.5000000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.1102230246251565e-16,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.1110928150218604e-16,
+            "column_gram": 2.220540236349078e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.006461022976818e-16,
+            "gamma_decomposition": 3.677613769070831e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 0.9999999999999997
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 2.0575511301405396e-18,
+            "column_gram": 2.2229411049857036e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 5.554927027128907e-17,
+            "gamma_decomposition": 2.7755575615628914e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 0.5,
+          "correction_norm": 0.4999999999999998
+        }
+      ],
+      "largest_absolute_residual": 6.661338147750939e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.7476,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.83835864,
+      "R_over_D": 0.41917932,
+      "choi_norm": 0.41917932,
+      "transposed_norm": 0.27945288000000024,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 2.7755575615628914e-17,
+        "right_variance": 2.7755575615628914e-17,
+        "frame_identity": 0.0,
+        "choi_norm": 0.0,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 5.551126565539656e-17,
+            "column_gram": 1.1102254091513388e-16,
+            "weighted_first": 5.551115123125783e-17,
+            "weighted_second": 9.732885339436697e-18,
+            "gamma_decomposition": 5.551115123125783e-17
+          },
+          "largest_column_gram_deviation": 0.27945288,
+          "weighted_gamma_deviation": 0.27945288,
+          "correction_norm": 0.27945288
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 6.479764004697673e-18,
+            "column_gram": 1.1102625477479198e-16,
+            "weighted_first": 2.7755575615628914e-17,
+            "weighted_second": 2.776153075088709e-17,
+            "gamma_decomposition": 2.775557561562892e-17
+          },
+          "largest_column_gram_deviation": 0.27945288,
+          "weighted_gamma_deviation": 0.13972644,
+          "correction_norm": 0.1397264400000001
+        }
+      ],
+      "largest_absolute_residual": 1.1102625477479198e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.7476,
+      "n": 8,
+      "regime": "all_saturated",
+      "number_saturated": 3,
+      "R": 3.0,
+      "R_over_D": 1.5,
+      "choi_norm": 1.5000000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.1102230246251565e-16,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.1110928150218604e-16,
+            "column_gram": 2.220540236349078e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.006461022976818e-16,
+            "gamma_decomposition": 3.677613769070831e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 0.9999999999999997
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 2.0575511301405396e-18,
+            "column_gram": 2.2229411049857036e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 5.554927027128907e-17,
+            "gamma_decomposition": 2.7755575615628914e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 0.5,
+          "correction_norm": 0.4999999999999998
+        }
+      ],
+      "largest_absolute_residual": 6.661338147750939e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.8,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.96,
+      "R_over_D": 0.48,
+      "choi_norm": 0.4800000000000001,
+      "transposed_norm": 0.3200000000000001,
+      "residuals": {
+        "diagonal_sum": 5.551115123125783e-17,
+        "left_variance": 8.326672684688674e-17,
+        "right_variance": 8.326672684688674e-17,
+        "frame_identity": 1.1102230246251565e-16,
+        "choi_norm": 1.1102230246251565e-16,
+        "transposed_blocks_squared": 1.0408340855860843e-17,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 5.551682641583499e-17,
+            "column_gram": 1.110246048325912e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 5.551682641583499e-17,
+            "gamma_decomposition": 1.6653345369377348e-16
+          },
+          "largest_column_gram_deviation": 0.3200000000000001,
+          "weighted_gamma_deviation": 0.31999999999999995,
+          "correction_norm": 0.31999999999999984
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 6.935053912195445e-18,
+            "column_gram": 1.1102680621749606e-16,
+            "weighted_first": 5.551115123125783e-17,
+            "weighted_second": 2.77633839771051e-17,
+            "gamma_decomposition": 5.551115123125783e-17
+          },
+          "largest_column_gram_deviation": 0.3200000000000001,
+          "weighted_gamma_deviation": 0.16,
+          "correction_norm": 0.16000000000000003
+        }
+      ],
+      "largest_absolute_residual": 1.6653345369377348e-16
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.8,
+      "n": 7,
+      "regime": "all_saturated",
+      "number_saturated": 3,
+      "R": 3.0,
+      "R_over_D": 1.5,
+      "choi_norm": 1.5000000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.1102230246251565e-16,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 0.0,
+            "weighted_commutator": 1.1110928150218604e-16,
+            "column_gram": 2.220540236349078e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.006461022976818e-16,
+            "gamma_decomposition": 3.677613769070831e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 0.9999999999999997
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 4.115102260281079e-18,
+            "weighted_commutator": 2.0575511301405396e-18,
+            "column_gram": 2.2229411049857036e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 5.554927027128907e-17,
+            "gamma_decomposition": 2.7755575615628914e-16
+          },
+          "largest_column_gram_deviation": 1.0,
+          "weighted_gamma_deviation": 0.5,
+          "correction_norm": 0.4999999999999998
+        }
+      ],
+      "largest_absolute_residual": 6.661338147750939e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.1,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.015225000000000004,
+      "R_over_D": 0.003806250000000001,
+      "choi_norm": 0.0038062500000000015,
+      "transposed_norm": 0.002500000000000003,
+      "residuals": {
+        "diagonal_sum": 4.336808689942018e-19,
+        "left_variance": 1.6940658945086007e-21,
+        "right_variance": 1.6940658945086007e-21,
+        "frame_identity": 8.673617379884035e-19,
+        "choi_norm": 4.336808689942018e-19,
+        "transposed_blocks_squared": 1.5881867761018131e-22,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 8.677171616804073e-19,
+            "column_gram": 4.355825238257497e-19,
+            "weighted_first": 4.336808689942018e-19,
+            "weighted_second": 2.3303621977926373e-19,
+            "gamma_decomposition": 8.673617379884035e-19
+          },
+          "largest_column_gram_deviation": 0.0025971933168334976,
+          "weighted_gamma_deviation": 0.002500000000000001,
+          "correction_norm": 0.00455520441770912
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 3.258402477165258e-19,
+            "column_gram": 4.455209409698771e-19,
+            "weighted_first": 2.168404344971009e-19,
+            "weighted_second": 2.1770886406127914e-19,
+            "gamma_decomposition": 2.2410796112123726e-19
+          },
+          "largest_column_gram_deviation": 0.0025971933168334976,
+          "weighted_gamma_deviation": 0.00125,
+          "correction_norm": 0.0019399744477863609
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.1690915714049534e-19,
+            "column_gram": 4.455209409698771e-19,
+            "weighted_first": 2.168404344971009e-19,
+            "weighted_second": 4.337152343993402e-19,
+            "gamma_decomposition": 2.710505431213761e-19
+          },
+          "largest_column_gram_deviation": 0.002597193316833498,
+          "weighted_gamma_deviation": 0.0012182952876298437,
+          "correction_norm": 0.002120823386846984
+        }
+      ],
+      "largest_absolute_residual": 5.551115123125783e-17
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.1,
+      "n": 4000,
+      "regime": "mixed",
+      "number_saturated": 6,
+      "R": 6.899999999999998,
+      "R_over_D": 1.7249999999999994,
+      "choi_norm": 1.7250000000000008,
+      "transposed_norm": 0.9999999999999999,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 6.661338147750939e-16,
+        "right_variance": 6.661338147750939e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 1.3322676295501878e-15,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6665379987883842e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 1.3262087348130016,
+          "weighted_gamma_deviation": 1.0000000000000002,
+          "correction_norm": 1.929165242803316
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.1102230246251565e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 9.71445146547012e-17,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 1.3262087348130016,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 0.7963543446495855
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6653345369377348e-16,
+            "column_gram": 1.2412670766236366e-16,
+            "weighted_first": 8.326672684688674e-17,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 9.71445146547012e-17
+          },
+          "largest_column_gram_deviation": 1.3262087348130016,
+          "weighted_gamma_deviation": 0.48774751208306244,
+          "correction_norm": 0.8905630062320862
+        }
+      ],
+      "largest_absolute_residual": 1.3322676295501878e-15
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.1,
+      "n": 80000,
+      "regime": "all_saturated",
+      "number_saturated": 15,
+      "R": 15.0,
+      "R_over_D": 3.75,
+      "choi_norm": 3.750000000000001,
+      "transposed_norm": 1.0000000000000029,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 8.881784197001252e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.2241655591100133e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 3.0,
+          "weighted_gamma_deviation": 1.0000000000000013,
+          "correction_norm": 2.999999999999999
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.2500095573736977e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000006,
+          "correction_norm": 1.0000000000000007
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6655103139350871e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 1.352373293462613
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.25,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.1025390625,
+      "R_over_D": 0.025634765625,
+      "choi_norm": 0.025634765625000017,
+      "transposed_norm": 0.015625000000000014,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 1.734723475976807e-17,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.6039656231068503e-18,
+            "column_gram": 1.788112030672749e-18,
+            "weighted_first": 1.734723475976807e-18,
+            "weighted_second": 1.861275019543e-18,
+            "gamma_decomposition": 3.469446951953614e-18
+          },
+          "largest_column_gram_deviation": 0.019009625097393224,
+          "weighted_gamma_deviation": 0.015624999999999997,
+          "correction_norm": 0.02944604887375188
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.734723475976807e-18,
+            "column_gram": 1.788112030672749e-18,
+            "weighted_first": 1.5178830414797062e-18,
+            "weighted_second": 1.7347979491898008e-18,
+            "gamma_decomposition": 1.734723475976807e-18
+          },
+          "largest_column_gram_deviation": 0.019009625097393224,
+          "weighted_gamma_deviation": 0.007812500000000002,
+          "correction_norm": 0.012310454828281015
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.6020852139652106e-18,
+            "column_gram": 1.939479807224432e-18,
+            "weighted_first": 1.3010426069826053e-18,
+            "weighted_second": 1.738241294296226e-18,
+            "gamma_decomposition": 1.5178830414797062e-18
+          },
+          "largest_column_gram_deviation": 0.01900962509739323,
+          "weighted_gamma_deviation": 0.00761813799126997,
+          "correction_norm": 0.013638291560457844
+        }
+      ],
+      "largest_absolute_residual": 5.551115123125783e-17
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.25,
+      "n": 256,
+      "regime": "mixed",
+      "number_saturated": 6,
+      "R": 8.25,
+      "R_over_D": 2.0625,
+      "choi_norm": 2.0625000000000004,
+      "transposed_norm": 1.0000000000000002,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6665379987883842e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 1.6930004681646915,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 2.1076377023360977
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.1102230246251565e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 9.71445146547012e-17,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 1.6930004681646917,
+          "weighted_gamma_deviation": 0.4999999999999998,
+          "correction_norm": 0.8302952872079876
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6653345369377348e-16,
+            "column_gram": 1.2412670766236366e-16,
+            "weighted_first": 8.326672684688674e-17,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 9.71445146547012e-17
+          },
+          "largest_column_gram_deviation": 1.693000468164692,
+          "weighted_gamma_deviation": 0.48862760856649157,
+          "correction_norm": 0.9629371138407554
+        }
+      ],
+      "largest_absolute_residual": 4.440892098500626e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.25,
+      "n": 2048,
+      "regime": "all_saturated",
+      "number_saturated": 15,
+      "R": 15.0,
+      "R_over_D": 3.75,
+      "choi_norm": 3.750000000000001,
+      "transposed_norm": 1.0000000000000029,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 8.881784197001252e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.2241655591100133e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 3.0,
+          "weighted_gamma_deviation": 1.0000000000000013,
+          "correction_norm": 2.999999999999999
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.2500095573736977e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000006,
+          "correction_norm": 1.0000000000000007
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6655103139350871e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 1.352373293462613
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.5,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.515625,
+      "R_over_D": 0.12890625,
+      "choi_norm": 0.12890625000000003,
+      "transposed_norm": 0.06250000000000001,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 2.7755575615628914e-17,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.0415862492427401e-17,
+            "column_gram": 7.152448122690996e-18,
+            "weighted_first": 6.938893903907228e-18,
+            "weighted_second": 7.445100078172e-18,
+            "gamma_decomposition": 1.3877787807814457e-17
+          },
+          "largest_column_gram_deviation": 0.10581252926029322,
+          "weighted_gamma_deviation": 0.0625,
+          "correction_norm": 0.1317273563960061
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 6.938893903907228e-18,
+            "column_gram": 7.152448122690996e-18,
+            "weighted_first": 6.071532165918825e-18,
+            "weighted_second": 6.939191796759203e-18,
+            "gamma_decomposition": 6.938893903907228e-18
+          },
+          "largest_column_gram_deviation": 0.10581252926029323,
+          "weighted_gamma_deviation": 0.031249999999999986,
+          "correction_norm": 0.051893455450499226
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.0408340855860843e-17,
+            "column_gram": 7.757919228897728e-18,
+            "weighted_first": 5.204170427930421e-18,
+            "weighted_second": 6.952965177184905e-18,
+            "gamma_decomposition": 6.071532165918825e-18
+          },
+          "largest_column_gram_deviation": 0.10581252926029325,
+          "weighted_gamma_deviation": 0.030539225535405723,
+          "correction_norm": 0.060183569615047214
+        }
+      ],
+      "largest_absolute_residual": 5.551115123125783e-17
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.5,
+      "n": 32,
+      "regime": "mixed",
+      "number_saturated": 6,
+      "R": 10.5,
+      "R_over_D": 2.625,
+      "choi_norm": 2.625000000000004,
+      "transposed_norm": 1.000000000000001,
+      "residuals": {
+        "diagonal_sum": 1.1102230246251565e-16,
+        "left_variance": 2.220446049250313e-16,
+        "right_variance": 2.220446049250313e-16,
+        "frame_identity": 0.0,
+        "choi_norm": 3.9968028886505635e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.220446050927379e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 2.1861406616345067,
+          "weighted_gamma_deviation": 0.9999999999999999,
+          "correction_norm": 2.4050918015573983
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.1102230246251565e-16,
+            "column_gram": 1.1443916996305594e-16,
+            "weighted_first": 9.71445146547012e-17,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 2.1861406616345085,
+          "weighted_gamma_deviation": 0.4999999999999998,
+          "correction_norm": 0.8868635248053254
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6653345369377348e-16,
+            "column_gram": 1.2412670766236366e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 9.71445146547012e-17
+          },
+          "largest_column_gram_deviation": 2.1861406616345085,
+          "weighted_gamma_deviation": 0.490768625927702,
+          "correction_norm": 1.0882885312084556
+        }
+      ],
+      "largest_absolute_residual": 3.9968028886505635e-15
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.5,
+      "n": 128,
+      "regime": "all_saturated",
+      "number_saturated": 15,
+      "R": 15.0,
+      "R_over_D": 3.75,
+      "choi_norm": 3.750000000000001,
+      "transposed_norm": 1.0000000000000029,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 8.881784197001252e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.2241655591100133e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 3.0,
+          "weighted_gamma_deviation": 1.0000000000000013,
+          "correction_norm": 2.999999999999999
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.2500095573736977e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000006,
+          "correction_norm": 1.0000000000000007
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6655103139350871e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 1.352373293462613
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.7476,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 1.5412038492626496,
+      "R_over_D": 0.3853009623156624,
+      "choi_norm": 0.38530096231566263,
+      "transposed_norm": 0.13972644000000012,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 1.0408340855860843e-17,
+        "right_variance": 1.0408340855860843e-17,
+        "frame_identity": 5.551115123125783e-17,
+        "choi_norm": 2.220446049250313e-16,
+        "transposed_blocks_squared": 1.0842021724855044e-19,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 4.1645075218376687e-17,
+            "column_gram": 2.775764605689567e-17,
+            "weighted_first": 2.7755575615628914e-17,
+            "weighted_second": 2.8067479537819464e-17,
+            "gamma_decomposition": 2.7755575615628914e-17
+          },
+          "largest_column_gram_deviation": 0.32008967185214504,
+          "weighted_gamma_deviation": 0.13972643999999998,
+          "correction_norm": 0.3458479277710382
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.3878579291741235e-17,
+            "column_gram": 2.8609792490763984e-17,
+            "weighted_first": 1.7474857006023847e-17,
+            "weighted_second": 1.3900754644397933e-17,
+            "gamma_decomposition": 1.9418999123218872e-17
+          },
+          "largest_column_gram_deviation": 0.32008967185214504,
+          "weighted_gamma_deviation": 0.06986322,
+          "correction_norm": 0.12578066608123067
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.3906761248863003e-17,
+            "column_gram": 2.8609792490763984e-17,
+            "weighted_first": 2.7755575615628914e-17,
+            "weighted_second": 2.0823036410403476e-17,
+            "gamma_decomposition": 2.7755575615628914e-17
+          },
+          "largest_column_gram_deviation": 0.32008967185214504,
+          "weighted_gamma_deviation": 0.06866805004819461,
+          "correction_norm": 0.15629322175436655
+        }
+      ],
+      "largest_absolute_residual": 2.220446049250313e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.7476,
+      "n": 10,
+      "regime": "mixed",
+      "number_saturated": 6,
+      "R": 13.0284520926265,
+      "R_over_D": 3.257113023156625,
+      "choi_norm": 3.2571130231566245,
+      "transposed_norm": 1.0000000000000013,
+      "residuals": {
+        "diagonal_sum": 1.1102230246251565e-16,
+        "left_variance": 4.440892098500626e-16,
+        "right_variance": 4.440892098500626e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 1.3877787807814457e-17,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6665379987883842e-16,
+            "column_gram": 1.1693368053382973e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 2.661275423224155,
+          "weighted_gamma_deviation": 1.0,
+          "correction_norm": 2.739357774729145
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.1102230246251565e-16,
+            "column_gram": 1.1817756664113215e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 2.6612754232241564,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 0.9504324486849618
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6653345369377348e-16,
+            "column_gram": 1.2412670766236366e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.6653345369377348e-16
+          },
+          "largest_column_gram_deviation": 2.6612754232241564,
+          "weighted_gamma_deviation": 0.4948579263889871,
+          "correction_norm": 1.2348315305076747
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.7476,
+      "n": 26,
+      "regime": "all_saturated",
+      "number_saturated": 15,
+      "R": 15.0,
+      "R_over_D": 3.75,
+      "choi_norm": 3.750000000000001,
+      "transposed_norm": 1.0000000000000029,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 8.881784197001252e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.2241655591100133e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 3.0,
+          "weighted_gamma_deviation": 1.0000000000000013,
+          "correction_norm": 2.999999999999999
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.2500095573736977e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000006,
+          "correction_norm": 1.0000000000000007
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6655103139350871e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 1.352373293462613
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.8,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 1.8816000000000004,
+      "R_over_D": 0.4704000000000001,
+      "choi_norm": 0.4704000000000001,
+      "transposed_norm": 0.1600000000000001,
+      "residuals": {
+        "diagonal_sum": 2.7755575615628914e-17,
+        "left_variance": 1.3877787807814457e-17,
+        "right_variance": 1.3877787807814457e-17,
+        "frame_identity": 1.1102230246251565e-16,
+        "choi_norm": 0.0,
+        "transposed_blocks_squared": 6.505213034913027e-19,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 5.553389834754607e-17,
+            "column_gram": 2.794101471519199e-17,
+            "weighted_first": 2.7755575615628914e-17,
+            "weighted_second": 1.491431806587288e-17,
+            "gamma_decomposition": 5.551115123125783e-17
+          },
+          "largest_column_gram_deviation": 0.38881490640100785,
+          "weighted_gamma_deviation": 0.16000000000000003,
+          "correction_norm": 0.41146657553941207
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.0853775853857652e-17,
+            "column_gram": 2.851334022207213e-17,
+            "weighted_first": 1.3877787807814457e-17,
+            "weighted_second": 1.3933367299921865e-17,
+            "gamma_decomposition": 1.5525089519492752e-17
+          },
+          "largest_column_gram_deviation": 0.3888149064010079,
+          "weighted_gamma_deviation": 0.08000000000000003,
+          "correction_norm": 0.14696667805757357
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.3919756561789733e-17,
+            "column_gram": 2.851334022207213e-17,
+            "weighted_first": 1.3877787807814457e-17,
+            "weighted_second": 2.775777500155777e-17,
+            "gamma_decomposition": 1.734723475976807e-17
+          },
+          "largest_column_gram_deviation": 0.3888149064010079,
+          "weighted_gamma_deviation": 0.07880343941529608,
+          "correction_norm": 0.1857048378139814
+        }
+      ],
+      "largest_absolute_residual": 1.1102230246251565e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.8,
+      "n": 8,
+      "regime": "mixed",
+      "number_saturated": 6,
+      "R": 13.372800000000002,
+      "R_over_D": 3.3432000000000004,
+      "choi_norm": 3.343200000000001,
+      "transposed_norm": 1.0,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 4.440892098500626e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 4.441842699938791e-16,
+            "column_gram": 1.2520541765465895e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.5293198400540002e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 2.722049215840267,
+          "weighted_gamma_deviation": 1.0000000000000002,
+          "correction_norm": 2.7848811954431554
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.113444416738916e-16,
+            "column_gram": 1.2520541765465895e-16,
+            "weighted_first": 1.6653345369377348e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 2.722049215840267,
+          "weighted_gamma_deviation": 0.49999999999999983,
+          "correction_norm": 0.9590898505696057
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6653345369377348e-16,
+            "column_gram": 2.220810563906671e-16,
+            "weighted_first": 8.326672684688674e-17,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 2.722049215840267,
+          "weighted_gamma_deviation": 0.4956103030067224,
+          "correction_norm": 1.255175051778672
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.8,
+      "n": 20,
+      "regime": "all_saturated",
+      "number_saturated": 15,
+      "R": 15.0,
+      "R_over_D": 3.75,
+      "choi_norm": 3.750000000000001,
+      "transposed_norm": 1.0000000000000029,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 8.881784197001252e-16,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 2.2241655591100133e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 2.220446049250313e-16,
+            "weighted_second": 1.19121601250752e-16,
+            "gamma_decomposition": 2.220446049250313e-16
+          },
+          "largest_column_gram_deviation": 3.0,
+          "weighted_gamma_deviation": 1.0000000000000013,
+          "correction_norm": 2.999999999999999
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.2500095573736977e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1102706874814725e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000006,
+          "correction_norm": 1.0000000000000007
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 5.551115123125783e-17,
+            "weighted_commutator": 1.6655103139350871e-16,
+            "column_gram": 1.2738115944464653e-16,
+            "weighted_first": 1.1102230246251565e-16,
+            "weighted_second": 1.1124744283495848e-16,
+            "gamma_decomposition": 1.1102230246251565e-16
+          },
+          "largest_column_gram_deviation": 3.000000000000001,
+          "weighted_gamma_deviation": 0.5000000000000001,
+          "correction_norm": 1.352373293462613
+        }
+      ],
+      "largest_absolute_residual": 8.881784197001252e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.1,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.011590874999999999,
+      "R_over_D": 0.0014488593749999998,
+      "choi_norm": 0.0014488593750000011,
+      "transposed_norm": 0.0007822609614344178,
+      "residuals": {
+        "diagonal_sum": 2.168404344971009e-19,
+        "left_variance": 2.117582368135751e-21,
+        "right_variance": 2.117582368135751e-21,
+        "frame_identity": 4.336808689942018e-19,
+        "choi_norm": 1.3010426069826053e-18,
+        "transposed_blocks_squared": 9.926167350636332e-24,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 6.511215596785135e-19,
+            "column_gram": 2.2351400383409363e-19,
+            "weighted_first": 4.336808689942018e-19,
+            "weighted_second": 2.1692807159591016e-19,
+            "gamma_decomposition": 6.505213034913027e-19
+          },
+          "largest_column_gram_deviation": 0.002032162749482128,
+          "weighted_gamma_deviation": 0.001869211889835755,
+          "correction_norm": 0.0009715030583993263
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.0919619187925683e-19,
+            "column_gram": 3.258074229112432e-19,
+            "weighted_first": 3.2526065174565133e-19,
+            "weighted_second": 1.0843723099842126e-19,
+            "gamma_decomposition": 3.2526065174565133e-19
+          },
+          "largest_column_gram_deviation": 0.002032162749482129,
+          "weighted_gamma_deviation": 0.0005302817941586714,
+          "correction_norm": 0.0010776146042374799
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 5.421037643235207e-19,
+            "column_gram": 3.258074229112432e-19,
+            "weighted_first": 3.7947076036992655e-19,
+            "weighted_second": 1.084708083592792e-19,
+            "gamma_decomposition": 4.336808689942018e-19
+          },
+          "largest_column_gram_deviation": 0.002032162749482129,
+          "weighted_gamma_deviation": 0.0006029599517734482,
+          "correction_norm": 0.0006355129431108688
+        }
+      ],
+      "largest_absolute_residual": 1.1775693440128314e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.1,
+      "n": 8000,
+      "regime": "mixed",
+      "number_saturated": 9,
+      "R": 11.726999999999999,
+      "R_over_D": 1.4658749999999998,
+      "choi_norm": 1.465875000000002,
+      "transposed_norm": 0.632388904430506,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 1.1102230246251565e-15,
+        "right_variance": 1.1102230246251565e-15,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 2.220446049250313e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 3.3310106929779836e-16,
+            "column_gram": 2.2206618550515327e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 5.551115123125783e-16
+          },
+          "largest_column_gram_deviation": 1.7961623138000262,
+          "weighted_gamma_deviation": 1.60793429926867,
+          "correction_norm": 1.0501302572984714
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.6653527899341955e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.0531133177191805e-16,
+            "weighted_second": 8.330023260948429e-17,
+            "gamma_decomposition": 2.706168622523819e-16
+          },
+          "largest_column_gram_deviation": 1.796162313800028,
+          "weighted_gamma_deviation": 0.4321565302024864,
+          "correction_norm": 0.9363068598957516
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 1.6657645144155543e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.6655197120167256e-16,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 1.796162313800028,
+          "weighted_gamma_deviation": 0.5502150629369515,
+          "correction_norm": 0.5886000399237548
+        }
+      ],
+      "largest_absolute_residual": 2.220446049250313e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.1,
+      "n": 16000000,
+      "regime": "all_saturated",
+      "number_saturated": 63,
+      "R": 63.0,
+      "R_over_D": 7.875,
+      "choi_norm": 7.875000000000007,
+      "transposed_norm": 1.0000000000000078,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 7.105427357601002e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.451856111102413e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 7.771561172376096e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 3.0000000000000036,
+          "correction_norm": 7.000000000000003
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 2.2210236888593096e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 5.273559366969494e-16,
+            "weighted_second": 1.667023887420229e-16,
+            "gamma_decomposition": 3.608224830031759e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 0.500000000000002,
+          "correction_norm": 2.0
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.225709249666583e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.944825404719983e-16,
+            "gamma_decomposition": 4.440892098500626e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 1.2777777777777786,
+          "correction_norm": 3.119473107915158
+        }
+      ],
+      "largest_absolute_residual": 7.105427357601002e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.25,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.084320068359375,
+      "R_over_D": 0.010540008544921875,
+      "choi_norm": 0.010540008544921878,
+      "transposed_norm": 0.004936812946737352,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 3.469446951953614e-18,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 3.470439840206328e-18,
+            "column_gram": 1.73489207425901e-18,
+            "weighted_first": 2.6020852139652106e-18,
+            "weighted_second": 1.3109102431275614e-18,
+            "gamma_decomposition": 1.734723475976807e-18
+          },
+          "largest_column_gram_deviation": 0.01357718489784469,
+          "weighted_gamma_deviation": 0.012224828452029842,
+          "correction_norm": 0.007399098793957233
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.3012484744088265e-18,
+            "column_gram": 1.7649532655793076e-18,
+            "weighted_first": 1.5178830414797062e-18,
+            "weighted_second": 8.681867859012794e-19,
+            "gamma_decomposition": 1.6263032587282567e-18
+          },
+          "largest_column_gram_deviation": 0.01357718489784469,
+          "weighted_gamma_deviation": 0.0033524941257617956,
+          "correction_norm": 0.007081637378669794
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 1.3011717793450267e-18,
+            "column_gram": 1.7649532655793076e-18,
+            "weighted_first": 1.734723475976807e-18,
+            "weighted_second": 8.701143191944931e-19,
+            "gamma_decomposition": 1.734723475976807e-18
+          },
+          "largest_column_gram_deviation": 0.01357718489784469,
+          "weighted_gamma_deviation": 0.004094064202606164,
+          "correction_norm": 0.00434360224862068
+        }
+      ],
+      "largest_absolute_residual": 1.1775693440128314e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.25,
+      "n": 512,
+      "regime": "mixed",
+      "number_saturated": 9,
+      "R": 16.171875,
+      "R_over_D": 2.021484375,
+      "choi_norm": 2.0214843750000013,
+      "transposed_norm": 0.7215002340823488,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 4.440892098500626e-16,
+        "right_variance": 4.440892098500626e-16,
+        "frame_identity": 4.440892098500626e-16,
+        "choi_norm": 1.3322676295501878e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 3.3310106929779836e-16,
+            "column_gram": 2.2206618550515327e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 5.551115123125783e-16
+          },
+          "largest_column_gram_deviation": 2.2662799174643347,
+          "weighted_gamma_deviation": 1.8034065437405906,
+          "correction_norm": 1.5477071792073902
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.6653527899341955e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.0531133177191805e-16,
+            "weighted_second": 8.335119437101145e-17,
+            "gamma_decomposition": 2.706168622523819e-16
+          },
+          "largest_column_gram_deviation": 2.2662799174643347,
+          "weighted_gamma_deviation": 0.4450694647671496,
+          "correction_norm": 1.0642616798775726
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 1.6657645144155543e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.6655197120167256e-16,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 2.2662799174643347,
+          "weighted_gamma_deviation": 0.6607811580744702,
+          "correction_norm": 0.762484759537887
+        }
+      ],
+      "largest_absolute_residual": 1.3322676295501878e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.25,
+      "n": 65536,
+      "regime": "all_saturated",
+      "number_saturated": 63,
+      "R": 63.0,
+      "R_over_D": 7.875,
+      "choi_norm": 7.875000000000007,
+      "transposed_norm": 1.0000000000000078,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 7.105427357601002e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.451856111102413e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 7.771561172376096e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 3.0000000000000036,
+          "correction_norm": 7.000000000000003
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 2.2210236888593096e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 5.273559366969494e-16,
+            "weighted_second": 1.667023887420229e-16,
+            "gamma_decomposition": 3.608224830031759e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 0.500000000000002,
+          "correction_norm": 2.0
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.225709249666583e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.944825404719983e-16,
+            "gamma_decomposition": 4.440892098500626e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 1.2777777777777786,
+          "correction_norm": 3.119473107915158
+        }
+      ],
+      "largest_absolute_residual": 7.105427357601002e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.5,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 0.544921875,
+      "R_over_D": 0.068115234375,
+      "choi_norm": 0.06811523437500004,
+      "transposed_norm": 0.022546882315073374,
+      "residuals": {
+        "diagonal_sum": 0.0,
+        "left_variance": 0.0,
+        "right_variance": 0.0,
+        "frame_identity": 0.0,
+        "choi_norm": 4.163336342344337e-17,
+        "transposed_blocks_squared": 0.0,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 1.3881759360825313e-17,
+            "column_gram": 6.93956829703604e-18,
+            "weighted_first": 1.0408340855860843e-17,
+            "weighted_second": 5.2436409725102455e-18,
+            "gamma_decomposition": 6.938893903907228e-18
+          },
+          "largest_column_gram_deviation": 0.07632386798805434,
+          "weighted_gamma_deviation": 0.05745950606098582,
+          "correction_norm": 0.053131166047839004
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 5.204993897635306e-18,
+            "column_gram": 7.05981306231723e-18,
+            "weighted_first": 6.071532165918825e-18,
+            "weighted_second": 3.4727471436051176e-18,
+            "gamma_decomposition": 6.5052130349130266e-18
+          },
+          "largest_column_gram_deviation": 0.07632386798805435,
+          "weighted_gamma_deviation": 0.013966982742275542,
+          "correction_norm": 0.03373394302506644
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 5.204687117380107e-18,
+            "column_gram": 7.05981306231723e-18,
+            "weighted_first": 6.938893903907228e-18,
+            "weighted_second": 3.4804572767779726e-18,
+            "gamma_decomposition": 6.938893903907228e-18
+          },
+          "largest_column_gram_deviation": 0.07632386798805443,
+          "weighted_gamma_deviation": 0.021116695948701664,
+          "correction_norm": 0.025480377527276773
+        }
+      ],
+      "largest_absolute_residual": 1.1775693440128314e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.5,
+      "n": 64,
+      "regime": "mixed",
+      "number_saturated": 9,
+      "R": 25.875,
+      "R_over_D": 3.234375,
+      "choi_norm": 3.2343750000000036,
+      "transposed_norm": 0.8430703308172559,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 4.440892098500626e-16,
+        "right_variance": 4.440892098500626e-16,
+        "frame_identity": 0.0,
+        "choi_norm": 3.552713678800501e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 3.337167946540778e-16,
+            "column_gram": 2.2206618550515327e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 5.551115123125783e-16
+          },
+          "largest_column_gram_deviation": 3.4209047779888917,
+          "weighted_gamma_deviation": 2.159793349977704,
+          "correction_norm": 2.6535174926287923
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.666752000171328e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.0531133177191805e-16,
+            "weighted_second": 8.336645015040332e-17,
+            "gamma_decomposition": 2.706168622523819e-16
+          },
+          "largest_column_gram_deviation": 3.420904777988895,
+          "weighted_gamma_deviation": 0.4658680619369263,
+          "correction_norm": 1.3051268009371315
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 1.6657645144155543e-16,
+            "column_gram": 2.2591401799415137e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.6655197120167256e-16,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 3.420904777988895,
+          "weighted_gamma_deviation": 0.8482551447483413,
+          "correction_norm": 1.2098771028672093
+        }
+      ],
+      "largest_absolute_residual": 3.552713678800501e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.5,
+      "n": 1024,
+      "regime": "all_saturated",
+      "number_saturated": 63,
+      "R": 63.0,
+      "R_over_D": 7.875,
+      "choi_norm": 7.875000000000007,
+      "transposed_norm": 1.0000000000000078,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 7.105427357601002e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.451856111102413e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 7.771561172376096e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 3.0000000000000036,
+          "correction_norm": 7.000000000000003
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 2.2210236888593096e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 5.273559366969494e-16,
+            "weighted_second": 1.667023887420229e-16,
+            "gamma_decomposition": 3.608224830031759e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 0.500000000000002,
+          "correction_norm": 2.0
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.225709249666583e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.944825404719983e-16,
+            "gamma_decomposition": 4.440892098500626e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 1.2777777777777786,
+          "correction_norm": 3.119473107915158
+        }
+      ],
+      "largest_absolute_residual": 7.105427357601002e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.7476,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 2.2722731476619242,
+      "R_over_D": 0.28403414345774053,
+      "choi_norm": 0.28403414345774075,
+      "transposed_norm": 0.060498939927962805,
+      "residuals": {
+        "diagonal_sum": 6.938893903907228e-18,
+        "left_variance": 6.938893903907228e-18,
+        "right_variance": 6.938893903907228e-18,
+        "frame_identity": 1.1102230246251565e-16,
+        "choi_norm": 2.220446049250313e-16,
+        "transposed_blocks_squared": 6.776263578034403e-21,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 2.775653181994598e-17,
+            "column_gram": 2.1169515937861355e-17,
+            "weighted_first": 2.0816681711721685e-17,
+            "weighted_second": 1.389214059303362e-17,
+            "gamma_decomposition": 2.7755575615628914e-17
+          },
+          "largest_column_gram_deviation": 0.28481334682594517,
+          "weighted_gamma_deviation": 0.16179565896868708,
+          "correction_norm": 0.24031485997614538
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.0408340855860843e-17,
+            "column_gram": 2.1169515937861355e-17,
+            "weighted_first": 1.9949319973733282e-17,
+            "weighted_second": 1.0408340855860843e-17,
+            "gamma_decomposition": 1.780802068307441e-17
+          },
+          "largest_column_gram_deviation": 0.28481334682594533,
+          "weighted_gamma_deviation": 0.03303977286685253,
+          "correction_norm": 0.09881227066132409
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 1.0451884829214124e-17,
+            "column_gram": 2.1169515937861355e-17,
+            "weighted_first": 1.9081958235744878e-17,
+            "weighted_second": 7.072993636061444e-18,
+            "gamma_decomposition": 1.214306433183765e-17
+          },
+          "largest_column_gram_deviation": 0.28481334682594533,
+          "weighted_gamma_deviation": 0.06448870075667468,
+          "correction_norm": 0.10785468392821417
+        }
+      ],
+      "largest_absolute_residual": 2.220446049250313e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.7476,
+      "n": 20,
+      "regime": "mixed",
+      "number_saturated": 9,
+      "R": 41.8700833532385,
+      "R_over_D": 5.233760419154812,
+      "choi_norm": 5.233760419154814,
+      "transposed_norm": 0.9401681509106077,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 1.7763568394002505e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.441326696406346e-16,
+            "column_gram": 4.449557262054371e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7769124835677133e-16,
+            "gamma_decomposition": 5.551115123125783e-16
+          },
+          "largest_column_gram_deviation": 5.09873115034655,
+          "weighted_gamma_deviation": 2.598240341307577,
+          "correction_norm": 4.5095895028387
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.9429532746902538e-16,
+            "column_gram": 4.449557262054371e-16,
+            "weighted_first": 3.0531133177191805e-16,
+            "weighted_second": 8.330023260948429e-17,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 5.09873115034655,
+          "weighted_gamma_deviation": 0.4862732781809768,
+          "correction_norm": 1.63704297205351
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.22064703862477e-16,
+            "column_gram": 4.449557262054371e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.667480904833895e-16,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 5.09873115034655,
+          "weighted_gamma_deviation": 1.0715316917499926,
+          "correction_norm": 2.014554617994356
+        }
+      ],
+      "largest_absolute_residual": 1.7763568394002505e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.7476,
+      "n": 92,
+      "regime": "all_saturated",
+      "number_saturated": 63,
+      "R": 63.0,
+      "R_over_D": 7.875,
+      "choi_norm": 7.875000000000007,
+      "transposed_norm": 1.0000000000000078,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 7.105427357601002e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.451856111102413e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 7.771561172376096e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 3.0000000000000036,
+          "correction_norm": 7.000000000000003
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 2.2210236888593096e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 5.273559366969494e-16,
+            "weighted_second": 1.667023887420229e-16,
+            "gamma_decomposition": 3.608224830031759e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 0.500000000000002,
+          "correction_norm": 2.0
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.225709249666583e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.944825404719983e-16,
+            "gamma_decomposition": 4.440892098500626e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 1.2777777777777786,
+          "correction_norm": 3.119473107915158
+        }
+      ],
+      "largest_absolute_residual": 7.105427357601002e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.8,
+      "n": 1,
+      "regime": "none_saturated",
+      "number_saturated": 0,
+      "R": 2.987136,
+      "R_over_D": 0.373392,
+      "choi_norm": 0.37339200000000006,
+      "transposed_norm": 0.07160372660025233,
+      "residuals": {
+        "diagonal_sum": 1.3877787807814457e-17,
+        "left_variance": 2.7755575615628914e-17,
+        "right_variance": 2.7755575615628914e-17,
+        "frame_identity": 5.551115123125783e-17,
+        "choi_norm": 5.551115123125783e-17,
+        "transposed_blocks_squared": 4.0657581468206416e-20,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.1671779819424865e-17,
+            "column_gram": 1.4304896245381992e-17,
+            "weighted_first": 2.7755575615628914e-17,
+            "weighted_second": 1.3920075028157926e-17,
+            "gamma_decomposition": 4.163336342344337e-17
+          },
+          "largest_column_gram_deviation": 0.3653286644207461,
+          "weighted_gamma_deviation": 0.19536820346964442,
+          "correction_norm": 0.3199485008135346
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.0418410988941297e-17,
+            "column_gram": 2.0851675066319564e-17,
+            "weighted_first": 2.0816681711721685e-17,
+            "weighted_second": 6.942165769052884e-18,
+            "gamma_decomposition": 2.2551405187698492e-17
+          },
+          "largest_column_gram_deviation": 0.3653286644207461,
+          "weighted_gamma_deviation": 0.03829925507060507,
+          "correction_norm": 0.12100423613412781
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 3.4694640916705324e-17,
+            "column_gram": 2.0851675066319564e-17,
+            "weighted_first": 2.42861286636753e-17,
+            "weighted_second": 6.954342947686768e-18,
+            "gamma_decomposition": 2.7755575615628914e-17
+          },
+          "largest_column_gram_deviation": 0.3653286644207461,
+          "weighted_gamma_deviation": 0.07902339451745473,
+          "correction_norm": 0.14307048829123575
+        }
+      ],
+      "largest_absolute_residual": 1.1775693440128314e-16
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.8,
+      "n": 16,
+      "regime": "mixed",
+      "number_saturated": 9,
+      "R": 45.27417599999999,
+      "R_over_D": 5.659271999999999,
+      "choi_norm": 5.659272000000002,
+      "transposed_norm": 0.9514246079201372,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 2.6645352591003757e-15,
+        "right_variance": 2.6645352591003757e-15,
+        "frame_identity": 2.6645352591003757e-15,
+        "choi_norm": 3.552713678800501e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 3.3373885330373043e-16,
+            "column_gram": 2.301959097388395e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 5.551115123125783e-16
+          },
+          "largest_column_gram_deviation": 5.417966177240348,
+          "weighted_gamma_deviation": 2.66953056754754,
+          "correction_norm": 4.910050415375343
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 1.6656835815886625e-16,
+            "column_gram": 2.301959097388395e-16,
+            "weighted_first": 3.191891195797325e-16,
+            "weighted_second": 1.1107465230484614e-16,
+            "gamma_decomposition": 3.226585665316861e-16
+          },
+          "largest_column_gram_deviation": 5.417966177240348,
+          "weighted_gamma_deviation": 0.48892693946527777,
+          "correction_norm": 1.6969910233992505
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.498929354731478e-16,
+            "column_gram": 2.301959097388395e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.9506192212679627e-16,
+            "gamma_decomposition": 3.3306690738754696e-16
+          },
+          "largest_column_gram_deviation": 5.4179661772403485,
+          "weighted_gamma_deviation": 1.1075952845913066,
+          "correction_norm": 2.190922772772641
+        }
+      ],
+      "largest_absolute_residual": 3.552713678800501e-15
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.8,
+      "n": 62,
+      "regime": "all_saturated",
+      "number_saturated": 63,
+      "R": 63.0,
+      "R_over_D": 7.875,
+      "choi_norm": 7.875000000000007,
+      "transposed_norm": 1.0000000000000078,
+      "residuals": {
+        "diagonal_sum": 2.220446049250313e-16,
+        "left_variance": 8.881784197001252e-16,
+        "right_variance": 8.881784197001252e-16,
+        "frame_identity": 8.881784197001252e-16,
+        "choi_norm": 7.105427357601002e-15,
+        "transposed_blocks_squared": 6.938893903907228e-18,
+        "transposed_norm_violation": 0.0
+      },
+      "gamma": [
+        {
+          "spectrum": [
+            1.0
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.1775693440128314e-16,
+            "weighted_commutator": 4.451856111102413e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 6.661338147750939e-16,
+            "weighted_second": 2.7763897528400905e-16,
+            "gamma_decomposition": 7.771561172376096e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 3.0000000000000036,
+          "correction_norm": 7.000000000000003
+        },
+        {
+          "spectrum": [
+            0.5,
+            0.5
+          ],
+          "residuals": {
+            "jacobian_imaginary": 7.850462293418876e-17,
+            "weighted_commutator": 2.2210236888593096e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 5.273559366969494e-16,
+            "weighted_second": 1.667023887420229e-16,
+            "gamma_decomposition": 3.608224830031759e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 0.500000000000002,
+          "correction_norm": 2.0
+        },
+        {
+          "spectrum": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "residuals": {
+            "jacobian_imaginary": 1.036506349677961e-16,
+            "weighted_commutator": 2.225709249666583e-16,
+            "column_gram": 3.3983607682563953e-16,
+            "weighted_first": 3.3306690738754696e-16,
+            "weighted_second": 1.944825404719983e-16,
+            "gamma_decomposition": 4.440892098500626e-16
+          },
+          "largest_column_gram_deviation": 7.000000000000005,
+          "weighted_gamma_deviation": 1.2777777777777786,
+          "correction_norm": 3.119473107915158
+        }
+      ],
+      "largest_absolute_residual": 7.105427357601002e-15
+    }
+  ]
+}

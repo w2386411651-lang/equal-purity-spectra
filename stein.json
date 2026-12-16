@@ -1,0 +1,2805 @@
+{
+  "scope": "Post hoc finite identity checks only. No asymptotic estimate is certified.",
+  "method": "Exact rational Haar projection. Every uncompressed Gram row verified.",
+  "tensor_orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "largest_gram_order": 720,
+  "coordinates": "x_a=sqrt(D) Tr(X P_a), z_a=sqrt(D) Tr(X^2 P_a); nonidentity labels",
+  "convention": "lhs = principal - gamma_product_rule - delta_correction",
+  "labels": "First two qubits shown, identities on all later qubits",
+  "phases_1_i_minus1_minusi": [
+    118,
+    60,
+    18,
+    60
+  ],
+  "transfer_checks": 126,
+  "mixed_checks": 108,
+  "all_exact_residuals_zero": true,
+  "cases": [
+    {
+      "D": 16,
+      "spectrum": [
+        "1/2",
+        "1/2"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "56/255",
+          "principal": "64/323",
+          "gamma_product_rule": "16/4845",
+          "delta_correction": "-8/323"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "32/323",
+          "principal": "1024/8721",
+          "gamma_product_rule": "11776/741285",
+          "delta_correction": "32/13005"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "64/765",
+          "principal": "512/4845",
+          "gamma_product_rule": "512/14535",
+          "delta_correction": "-64/4845"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "56/255",
+          "principal": "64/323",
+          "gamma_product_rule": "16/4845",
+          "delta_correction": "-8/323"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "32/323",
+          "principal": "1024/8721",
+          "gamma_product_rule": "11776/741285",
+          "delta_correction": "32/13005"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-64/765",
+          "principal": "-512/4845",
+          "gamma_product_rule": "-512/14535",
+          "delta_correction": "64/4845"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "56/255",
+          "principal": "896/4845",
+          "gamma_product_rule": "-91/19380",
+          "delta_correction": "-581/19380"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "448/4845",
+          "principal": "2048/27455",
+          "gamma_product_rule": "-64/16473",
+          "delta_correction": "-384/27455"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "64/323",
+          "gamma_product_rule": "944/4845",
+          "delta_correction": "16/4845"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "112/255"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "56/255"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "28/255"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 16,
+      "spectrum": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "56/255",
+          "principal": "1700032/8241345",
+          "gamma_product_rule": "3536/484785",
+          "delta_correction": "-56648/2747115"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "850016/8241345",
+          "principal": "50861056/370860525",
+          "gamma_product_rule": "2482688/100073475",
+          "delta_correction": "57966368/6304628925"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "16192/144585",
+          "principal": "368128/2747115",
+          "gamma_product_rule": "368128/8241345",
+          "delta_correction": "-186688/8241345"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "56/255",
+          "principal": "1700032/8241345",
+          "gamma_product_rule": "3536/484785",
+          "delta_correction": "-56648/2747115"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "850016/8241345",
+          "principal": "50861056/370860525",
+          "gamma_product_rule": "2482688/100073475",
+          "delta_correction": "57966368/6304628925"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-16192/144585",
+          "principal": "-368128/2747115",
+          "gamma_product_rule": "-368128/8241345",
+          "delta_correction": "186688/8241345"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "112/255",
+          "gamma_product_rule": "0",
+          "delta_correction": "-31/510"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "56/255",
+          "principal": "23168/130815",
+          "gamma_product_rule": "-4481/523260",
+          "delta_correction": "-17759/523260"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "11584/130815",
+          "principal": "46389248/700514325",
+          "gamma_product_rule": "-4397536/700514325",
+          "delta_correction": "-1249504/77834925"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "1700032/8241345",
+          "gamma_product_rule": "109328/549423",
+          "delta_correction": "3536/484785"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "112/255"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "632/2295"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "1268/6885"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 16,
+      "spectrum": [
+        "1/2",
+        "1/3",
+        "1/6"
+      ],
+      "m2": "7/18",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "752/2295",
+          "gamma_product_rule": "0",
+          "delta_correction": "-281/4590"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "2632/20655",
+          "principal": "2731328/24724035",
+          "gamma_product_rule": "47792/24724035",
+          "delta_correction": "-155656/8241345"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "1365664/31788045",
+          "principal": "52579328/1112581575",
+          "gamma_product_rule": "15873536/2701983825",
+          "delta_correction": "-29836256/18913886775"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "832/20655",
+          "principal": "18944/392445",
+          "gamma_product_rule": "18944/1177335",
+          "delta_correction": "-9536/1177335"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "7/18",
+          "principal": "752/2295",
+          "gamma_product_rule": "0",
+          "delta_correction": "-281/4590"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "2632/20655",
+          "principal": "2731328/24724035",
+          "gamma_product_rule": "47792/24724035",
+          "delta_correction": "-155656/8241345"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "1365664/31788045",
+          "principal": "52579328/1112581575",
+          "gamma_product_rule": "15873536/2701983825",
+          "delta_correction": "-29836256/18913886775"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-832/20655",
+          "principal": "-18944/392445",
+          "gamma_product_rule": "-18944/1177335",
+          "delta_correction": "9536/1177335"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "752/2295",
+          "gamma_product_rule": "0",
+          "delta_correction": "-281/4590"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "2632/20655",
+          "principal": "896/8721",
+          "gamma_product_rule": "-4247/1569780",
+          "delta_correction": "-6901/313956"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "3136/78489",
+          "principal": "21649408/700514325",
+          "gamma_product_rule": "-1132016/700514325",
+          "delta_correction": "-1735792/233504775"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "2731328/24724035",
+          "gamma_product_rule": "894512/8241345",
+          "delta_correction": "47792/24724035"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "752/2295"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "328/2295"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "1372/20655"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 64,
+      "spectrum": [
+        "1/2",
+        "1/2"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "992/4095",
+          "principal": "717824/3018015",
+          "gamma_product_rule": "4864/3018015",
+          "delta_correction": "-288/47905"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "358912/3018015",
+          "principal": "252510208/1933685325",
+          "gamma_product_rule": "105152512/13535797275",
+          "delta_correction": "1596928/410175675"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "512/9009",
+          "principal": "16384/201201",
+          "gamma_product_rule": "16384/603603",
+          "delta_correction": "-512/201201"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "992/4095",
+          "principal": "717824/3018015",
+          "gamma_product_rule": "4864/3018015",
+          "delta_correction": "-288/47905"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "358912/3018015",
+          "principal": "252510208/1933685325",
+          "gamma_product_rule": "105152512/13535797275",
+          "delta_correction": "1596928/410175675"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-512/9009",
+          "principal": "-16384/201201",
+          "gamma_product_rule": "-16384/603603",
+          "delta_correction": "512/201201"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "992/4095",
+          "principal": "63488/274365",
+          "gamma_product_rule": "-1891/1097460",
+          "delta_correction": "-10013/1097460"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "31744/274365",
+          "principal": "44695552/410175675",
+          "gamma_product_rule": "-31744/19532175",
+          "delta_correction": "-698368/136725225"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "717824/3018015",
+          "gamma_product_rule": "142592/603603",
+          "delta_correction": "4864/3018015"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "1984/4095"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "992/4095"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "496/4095"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 64,
+      "spectrum": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "992/4095",
+          "principal": "139942912/582941205",
+          "gamma_product_rule": "4120832/1515647133",
+          "delta_correction": "-12382816/2526078555"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "69971456/582941205",
+          "principal": "896726555230208/6423805134972225",
+          "gamma_product_rule": "10853699452928/917686447853175",
+          "delta_correction": "16563351268864/2141268378324075"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "2667008/37702665",
+          "principal": "253018112/2526078555",
+          "gamma_product_rule": "253018112/7578235665",
+          "delta_correction": "-30032384/7578235665"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "992/4095",
+          "principal": "139942912/582941205",
+          "gamma_product_rule": "4120832/1515647133",
+          "delta_correction": "-12382816/2526078555"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "69971456/582941205",
+          "principal": "896726555230208/6423805134972225",
+          "gamma_product_rule": "10853699452928/917686447853175",
+          "delta_correction": "16563351268864/2141268378324075"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-2667008/37702665",
+          "principal": "-253018112/2526078555",
+          "gamma_product_rule": "-253018112/7578235665",
+          "delta_correction": "30032384/7578235665"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "1984/4095",
+          "gamma_product_rule": "0",
+          "delta_correction": "-127/8190"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "992/4095",
+          "principal": "1697792/7407855",
+          "gamma_product_rule": "-83801/29631420",
+          "delta_correction": "-303143/29631420"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "848896/7407855",
+          "principal": "665241911296/6279379408575",
+          "gamma_product_rule": "-16331361152/6279379408575",
+          "delta_correction": "-12668718464/2093126469525"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "139942912/582941205",
+          "gamma_product_rule": "85650176/360868365",
+          "delta_correction": "4120832/1515647133"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "1984/4095"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "1568/5265"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "21584/110565"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 64,
+      "spectrum": [
+        "1/2",
+        "1/3",
+        "1/6"
+      ],
+      "m2": "7/18",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "2752/7371",
+          "gamma_product_rule": "0",
+          "delta_correction": "-229/14742"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "1376/9477",
+          "principal": "3211375616/22734706995",
+          "gamma_product_rule": "21893888/22734706995",
+          "delta_correction": "-12383648/2526078555"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "1605687808/29230337565",
+          "principal": "8473406930944/142751225221605",
+          "gamma_product_rule": "205377339392/61179096523545",
+          "delta_correction": "91529468416/85650735132963"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "31232/1077219",
+          "principal": "2965504/72173673",
+          "gamma_product_rule": "2965504/216521019",
+          "delta_correction": "-346624/216521019"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "7/18",
+          "principal": "2752/7371",
+          "gamma_product_rule": "0",
+          "delta_correction": "-229/14742"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "1376/9477",
+          "principal": "3211375616/22734706995",
+          "gamma_product_rule": "21893888/22734706995",
+          "delta_correction": "-12383648/2526078555"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "1605687808/29230337565",
+          "principal": "8473406930944/142751225221605",
+          "gamma_product_rule": "205377339392/61179096523545",
+          "delta_correction": "91529468416/85650735132963"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-31232/1077219",
+          "principal": "-2965504/72173673",
+          "gamma_product_rule": "-2965504/216521019",
+          "delta_correction": "346624/216521019"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "2752/7371",
+          "gamma_product_rule": "0",
+          "delta_correction": "-229/14742"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "1376/9477",
+          "principal": "145408/1058265",
+          "gamma_product_rule": "-91487/88894260",
+          "delta_correction": "-601121/88894260"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "508928/9524385",
+          "principal": "20872822784/418625293905",
+          "gamma_product_rule": "-311409088/418625293905",
+          "delta_correction": "-43877056/15504640515"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "3211375616/22734706995",
+          "gamma_product_rule": "1063160576/7578235665",
+          "delta_correction": "21893888/22734706995"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "2752/7371"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "1184/7371"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "3472/47385"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 256,
+      "spectrum": [
+        "1/2",
+        "1/2"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "16256/65535",
+          "principal": "36061184/145972659",
+          "gamma_product_rule": "339968/729863295",
+          "delta_correction": "-4224/2862209"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "18030592/145972659",
+          "principal": "1244999450624/9791408047743",
+          "gamma_product_rule": "112828874752/48957040238715",
+          "delta_correction": "21659426816/16319013412905"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "28672/939335",
+          "principal": "1572864/34755395",
+          "gamma_product_rule": "524288/34755395",
+          "delta_correction": "-12288/34755395"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "16256/65535",
+          "principal": "36061184/145972659",
+          "gamma_product_rule": "339968/729863295",
+          "delta_correction": "-4224/2862209"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "18030592/145972659",
+          "principal": "1244999450624/9791408047743",
+          "gamma_product_rule": "112828874752/48957040238715",
+          "delta_correction": "21659426816/16319013412905"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-28672/939335",
+          "principal": "-1572864/34755395",
+          "gamma_product_rule": "-524288/34755395",
+          "delta_correction": "12288/34755395"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "16256/65535",
+          "principal": "4161536/16973565",
+          "gamma_product_rule": "-32131/67894260",
+          "delta_correction": "-162941/67894260"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "2080768/16973565",
+          "principal": "45810188288/379511939835",
+          "gamma_product_rule": "-2080768/4464846351",
+          "delta_correction": "-178946048/126503979945"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "36061184/145972659",
+          "gamma_product_rule": "179965952/729863295",
+          "delta_correction": "339968/729863295"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "32512/65535"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "16256/65535"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "8128/65535"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 256,
+      "spectrum": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "m2": "1/2",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "16256/65535",
+          "principal": "1859102359552/7508103715665",
+          "gamma_product_rule": "5644767232/7508103715665",
+          "delta_correction": "-992498816/834233746185"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "929551179776/7508103715665",
+          "principal": "101436103478738944/781480975244991525",
+          "gamma_product_rule": "46406712317444096/13285176579164855925",
+          "delta_correction": "11072453174124544/4428392193054951975"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "362057728/9662939145",
+          "principal": "138631708672/2502701238555",
+          "gamma_product_rule": "138631708672/7508103715665",
+          "delta_correction": "-238555136/441653159745"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "16256/65535",
+          "principal": "1859102359552/7508103715665",
+          "gamma_product_rule": "5644767232/7508103715665",
+          "delta_correction": "-992498816/834233746185"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "929551179776/7508103715665",
+          "principal": "101436103478738944/781480975244991525",
+          "gamma_product_rule": "46406712317444096/13285176579164855925",
+          "delta_correction": "11072453174124544/4428392193054951975"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-362057728/9662939145",
+          "principal": "-138631708672/2502701238555",
+          "gamma_product_rule": "-138631708672/7508103715665",
+          "delta_correction": "238555136/441653159745"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "1/2",
+          "principal": "32512/65535",
+          "gamma_product_rule": "0",
+          "delta_correction": "-511/131070"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "16256/65535",
+          "principal": "112099328/458286255",
+          "gamma_product_rule": "-1391801/1833145020",
+          "delta_correction": "-4923719/1833145020"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "56049664/458286255",
+          "principal": "97204144439296/810912322478475",
+          "gamma_product_rule": "-602625316352/810912322478475",
+          "delta_correction": "-456675986944/270304107492825"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "1859102359552/7508103715665",
+          "gamma_product_rule": "41187946496/166846749237",
+          "delta_correction": "5644767232/7508103715665"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "32512/65535"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "179072/589815"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "350528/1769445"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    },
+    {
+      "D": 256,
+      "spectrum": [
+        "1/2",
+        "1/3",
+        "1/6"
+      ],
+      "m2": "7/18",
+      "transfers": [
+        {
+          "test": "commuting_positive_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "227072/589815",
+          "gamma_product_rule": "0",
+          "delta_correction": "-4601/1179630"
+        },
+        {
+          "test": "commuting_positive_2",
+          "derivative": "IX",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "IX"
+          ],
+          "lhs": "794752/5308335",
+          "principal": "478717067264/3217758735285",
+          "gamma_product_rule": "903827456/3217758735285",
+          "delta_correction": "-1314124928/1072586245095"
+        },
+        {
+          "test": "commuting_positive_3",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XI",
+            "IX",
+            "XX"
+          ],
+          "lhs": "1675509735424/28959828617565",
+          "principal": "5190764560646144/87501730818937275",
+          "gamma_product_rule": "395480928914243584/385270120795780821825",
+          "delta_correction": "18792859763924992/42807791199531202425"
+        },
+        {
+          "test": "commuting_positive_repeated",
+          "derivative": "XX",
+          "A": [
+            "XI",
+            "IX"
+          ],
+          "h": [
+            "XX",
+            "XX"
+          ],
+          "lhs": "50778112/3220979715",
+          "principal": "2778202112/119176249455",
+          "gamma_product_rule": "2778202112/357528748365",
+          "delta_correction": "-79966208/357528748365"
+        },
+        {
+          "test": "commuting_negative_1",
+          "derivative": "XX",
+          "A": [],
+          "h": [
+            "XX"
+          ],
+          "lhs": "7/18",
+          "principal": "227072/589815",
+          "gamma_product_rule": "0",
+          "delta_correction": "-4601/1179630"
+        },
+        {
+          "test": "commuting_negative_2",
+          "derivative": "YY",
+          "A": [
+            "XX"
+          ],
+          "h": [
+            "XX",
+            "YY"
+          ],
+          "lhs": "794752/5308335",
+          "principal": "478717067264/3217758735285",
+          "gamma_product_rule": "903827456/3217758735285",
+          "delta_correction": "-1314124928/1072586245095"
+        },
+        {
+          "test": "commuting_negative_3",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "XX",
+            "YY",
+            "ZZ"
+          ],
+          "lhs": "1675509735424/28959828617565",
+          "principal": "5190764560646144/87501730818937275",
+          "gamma_product_rule": "395480928914243584/385270120795780821825",
+          "delta_correction": "18792859763924992/42807791199531202425"
+        },
+        {
+          "test": "commuting_negative_repeated",
+          "derivative": "ZZ",
+          "A": [
+            "XX",
+            "YY"
+          ],
+          "h": [
+            "ZZ",
+            "ZZ"
+          ],
+          "lhs": "-50778112/3220979715",
+          "principal": "-2778202112/119176249455",
+          "gamma_product_rule": "-2778202112/357528748365",
+          "delta_correction": "79966208/357528748365"
+        },
+        {
+          "test": "anticommuting_1",
+          "derivative": "XI",
+          "A": [],
+          "h": [
+            "XI"
+          ],
+          "lhs": "7/18",
+          "principal": "227072/589815",
+          "gamma_product_rule": "0",
+          "delta_correction": "-4601/1179630"
+        },
+        {
+          "test": "anticommuting_2",
+          "derivative": "YI",
+          "A": [
+            "XI"
+          ],
+          "h": [
+            "XI",
+            "YI"
+          ],
+          "lhs": "794752/5308335",
+          "principal": "1933312/13093893",
+          "gamma_product_rule": "-224201/785633580",
+          "delta_correction": "-16475/9242748"
+        },
+        {
+          "test": "anticommuting_3",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "YI",
+            "ZI"
+          ],
+          "lhs": "6766592/117845037",
+          "principal": "1326594878603264/23516457351875775",
+          "gamma_product_rule": "-5122024323328/23516457351875775",
+          "delta_correction": "-884957358848/1119831302470275"
+        },
+        {
+          "test": "anticommuting_repeated",
+          "derivative": "ZI",
+          "A": [
+            "XI",
+            "YI"
+          ],
+          "h": [
+            "ZI",
+            "ZI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        },
+        {
+          "test": "diagonal_product_rule",
+          "derivative": "XX",
+          "A": [
+            "XX",
+            "XI"
+          ],
+          "h": [
+            "XI"
+          ],
+          "lhs": "0",
+          "principal": "478717067264/3217758735285",
+          "gamma_product_rule": "159271079936/1072586245095",
+          "delta_correction": "903827456/3217758735285"
+        },
+        {
+          "test": "imaginary_phase",
+          "derivative": "XI",
+          "A": [
+            "YI"
+          ],
+          "h": [
+            "XI",
+            "XI",
+            "YI"
+          ],
+          "lhs": "0",
+          "principal": "0",
+          "gamma_product_rule": "0",
+          "delta_correction": "0"
+        }
+      ],
+      "mixed_moments": [
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "XI",
+          "value": "227072/589815"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 1,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "97408/589815"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "XI",
+          "value": "398272/5308335"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "IX",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XX",
+          "b": "YY",
+          "value": "0"
+        },
+        {
+          "u": 2,
+          "v": 2,
+          "a": "XI",
+          "b": "YI",
+          "value": "0"
+        }
+      ],
+      "all_residuals_zero": true
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "scope": "Post hoc deterministic float64/complex128 checks, no Haar average or samples.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "k": 2,
+  "D": 4,
+  "q": "1/4",
+  "eta_fourth_power": "103/65536",
+  "eta": 0.1991082812846856,
+  "spectra": {
+    "p": [
+      0.5,
+      0.5,
+      0,
+      0
+    ],
+    "s": [
+      0.6666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0
+    ]
+  },
+  "basis": "Common unitary from QR of fixed complex integer matrix in overlap_check.py",
+  "family_size": 90,
+  "family": "All real zero-sum ordered triples of nonidentity Paulis",
+  "coefficients": "epsilon_t times product of the three channel retention factors",
+  "overlap_formula": "sum_j binom(3,j) binom(n-3,3-j) B_j / binom(n,3)",
+  "interpretation": "B_j here conditions on the fixed X. B_0=mu_X^2. No eigenbasis averaging.",
+  "dense_cases": 8,
+  "six_copy_cases": 4,
+  "max_abs_residual": 6.938893903907228e-18,
+  "first_error_rule": "p has zero first moment at D=4. Check absolute error, leave relative error null.",
+  "max_relative_first_s": 3.5706265936434037e-13,
+  "max_relative_second": 1.3490562285073057e-15,
+  "cases": [
+    {
+      "channel": "local",
+      "spectrum": "p",
+      "n": 4,
+      "overlap_probabilities": [
+        "0",
+        "0",
+        "3/4",
+        "1/4"
+      ],
+      "B_0_to_3": [
+        2.535789701042189e-38,
+        5.3781127411909556e-09,
+        1.8454715716373913e-06,
+        0.00081997508364489
+      ],
+      "first_contracted": -1.5924219408380846e-19,
+      "second_by_overlaps": 0.00020637787458995053,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 256,
+      "first_direct": 5.339695699491109e-18,
+      "second_direct": 0.00020637787458995058,
+      "max_abs_residual": 5.498937893574918e-18,
+      "relative_first": null,
+      "relative_second": 2.6267403292133214e-16
+    },
+    {
+      "channel": "local",
+      "spectrum": "s",
+      "n": 4,
+      "overlap_probabilities": [
+        "0",
+        "0",
+        "3/4",
+        "1/4"
+      ],
+      "B_0_to_3": [
+        5.3905495604501855e-11,
+        1.278686498100063e-08,
+        2.620934992966566e-06,
+        0.0008181465790602077
+      ],
+      "first_contracted": 7.342036202886898e-06,
+      "second_by_overlaps": 0.00020650234600977686,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 256,
+      "first_direct": 7.342036202889236e-06,
+      "second_direct": 0.0002065023460097769,
+      "max_abs_residual": 2.3386579673691232e-18,
+      "relative_first": 3.1852988772372983e-13,
+      "relative_second": 2.6251570343761927e-16
+    },
+    {
+      "channel": "local",
+      "spectrum": "p",
+      "n": 5,
+      "overlap_probabilities": [
+        "0",
+        "3/10",
+        "3/5",
+        "1/10"
+      ],
+      "B_0_to_3": [
+        2.535789701042189e-38,
+        5.3781127411909556e-09,
+        1.8454715716373913e-06,
+        0.00081997508364489
+      ],
+      "first_contracted": -1.5924219408380846e-19,
+      "second_by_overlaps": 8.31064047412938e-05,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 1024,
+      "first_direct": 1.4907779871675686e-18,
+      "second_direct": 8.310640474129378e-05,
+      "max_abs_residual": 1.650020181251377e-18,
+      "relative_first": null,
+      "relative_second": 1.6307440080288836e-16
+    },
+    {
+      "channel": "local",
+      "spectrum": "s",
+      "n": 5,
+      "overlap_probabilities": [
+        "0",
+        "3/10",
+        "3/5",
+        "1/10"
+      ],
+      "B_0_to_3": [
+        5.3905495604501855e-11,
+        1.278686498100063e-08,
+        2.620934992966566e-06,
+        0.0008181465790602077
+      ],
+      "first_contracted": 7.342036202886898e-06,
+      "second_by_overlaps": 8.339105496129501e-05,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 1024,
+      "first_direct": 7.342036202884276e-06,
+      "second_direct": 8.339105496129496e-05,
+      "max_abs_residual": 2.6215669717520595e-18,
+      "relative_first": 3.5706265936434037e-13,
+      "relative_second": 6.500710255966448e-16
+    },
+    {
+      "channel": "local",
+      "spectrum": "p",
+      "n": 6,
+      "overlap_probabilities": [
+        "1/20",
+        "9/20",
+        "9/20",
+        "1/20"
+      ],
+      "B_0_to_3": [
+        2.535789701042189e-38,
+        5.3781127411909556e-09,
+        1.8454715716373913e-06,
+        0.00081997508364489
+      ],
+      "first_contracted": -1.5924219408380846e-19,
+      "second_by_overlaps": 4.1831636540214865e-05,
+      "method": "direct product traces on all ordered monomial pairs",
+      "pair_counts_by_overlap": [
+        162000,
+        1458000,
+        1458000,
+        162000
+      ],
+      "direct_B_0_to_3": [
+        4.434108570305577e-28,
+        5.378112741190959e-09,
+        1.845471571637391e-06,
+        0.0008199750836448898
+      ],
+      "first_direct": 5.0654472761216036e-23,
+      "second_direct": 4.183163654021484e-05,
+      "max_abs_residual": 2.168404344971009e-19,
+      "relative_first": null,
+      "relative_second": 6.479558667536269e-16
+    },
+    {
+      "channel": "local",
+      "spectrum": "s",
+      "n": 6,
+      "overlap_probabilities": [
+        "1/20",
+        "9/20",
+        "9/20",
+        "1/20"
+      ],
+      "B_0_to_3": [
+        5.3905495604501855e-11,
+        1.278686498100063e-08,
+        2.620934992966566e-06,
+        0.0008181465790602077
+      ],
+      "first_contracted": 7.342036202886898e-06,
+      "second_by_overlaps": 4.2092506484361575e-05,
+      "method": "direct product traces on all ordered monomial pairs",
+      "pair_counts_by_overlap": [
+        162000,
+        1458000,
+        1458000,
+        162000
+      ],
+      "direct_B_0_to_3": [
+        5.390549560450179e-11,
+        1.2786864981000626e-08,
+        2.6209349929665655e-06,
+        0.0008181465790602071
+      ],
+      "first_direct": 7.342036202886889e-06,
+      "second_direct": 4.209250648436154e-05,
+      "max_abs_residual": 6.505213034913027e-19,
+      "relative_first": 1.1536757976230708e-15,
+      "relative_second": 8.04925168872036e-16
+    },
+    {
+      "channel": "global",
+      "spectrum": "p",
+      "n": 4,
+      "overlap_probabilities": [
+        "0",
+        "0",
+        "3/4",
+        "1/4"
+      ],
+      "B_0_to_3": [
+        7.624826036762568e-38,
+        1.7956771021174721e-37,
+        1.5408151324376717e-05,
+        0.005474232963973575
+      ],
+      "first_contracted": -2.761322087963439e-19,
+      "second_by_overlaps": 0.0013801143544866763,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 256,
+      "first_direct": -1.1384122811097797e-18,
+      "second_direct": 0.001380114354486677,
+      "max_abs_residual": 1.1384122811097797e-18,
+      "relative_first": null,
+      "relative_second": 4.71353189955958e-16
+    },
+    {
+      "channel": "global",
+      "spectrum": "s",
+      "n": 4,
+      "overlap_probabilities": [
+        "0",
+        "0",
+        "3/4",
+        "1/4"
+      ],
+      "B_0_to_3": [
+        3.067374743778457e-09,
+        1.391675083387667e-07,
+        1.5818256745102788e-05,
+        0.005482102042774214
+      ],
+      "first_contracted": 5.5383885235494786e-05,
+      "second_by_overlaps": 0.0013823892032523806,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 256,
+      "first_direct": 5.538388523549574e-05,
+      "second_direct": 0.0013823892032523808,
+      "max_abs_residual": 9.554531645028508e-19,
+      "relative_first": 1.7251465122755848e-14,
+      "relative_second": 1.5685917828852768e-16
+    },
+    {
+      "channel": "global",
+      "spectrum": "p",
+      "n": 5,
+      "overlap_probabilities": [
+        "0",
+        "3/10",
+        "3/5",
+        "1/10"
+      ],
+      "B_0_to_3": [
+        7.624826036762568e-38,
+        1.7956771021174721e-37,
+        1.5408151324376717e-05,
+        0.005474232963973575
+      ],
+      "first_contracted": -2.761322087963439e-19,
+      "second_by_overlaps": 0.0005566681871919836,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 1024,
+      "first_direct": 1.5720931501039814e-18,
+      "second_direct": 0.0005566681871919836,
+      "max_abs_residual": 1.8482253589003254e-18,
+      "relative_first": null,
+      "relative_second": 0.0
+    },
+    {
+      "channel": "global",
+      "spectrum": "s",
+      "n": 5,
+      "overlap_probabilities": [
+        "0",
+        "3/10",
+        "3/5",
+        "1/10"
+      ],
+      "B_0_to_3": [
+        3.067374743778457e-09,
+        1.391675083387667e-07,
+        1.5818256745102788e-05,
+        0.005482102042774214
+      ],
+      "first_contracted": 5.5383885235494786e-05,
+      "second_by_overlaps": 0.0005577429085769847,
+      "method": "eigh of dense U_n",
+      "matrix_dimension": 1024,
+      "first_direct": 5.538388523549406e-05,
+      "second_direct": 0.0005577429085769844,
+      "max_abs_residual": 7.250602028496811e-19,
+      "relative_first": 1.3091537362658692e-14,
+      "relative_second": 3.887820556075625e-16
+    },
+    {
+      "channel": "global",
+      "spectrum": "p",
+      "n": 6,
+      "overlap_probabilities": [
+        "1/20",
+        "9/20",
+        "9/20",
+        "1/20"
+      ],
+      "B_0_to_3": [
+        7.624826036762568e-38,
+        1.7956771021174721e-37,
+        1.5408151324376717e-05,
+        0.005474232963973575
+      ],
+      "first_contracted": -2.761322087963439e-19,
+      "second_by_overlaps": 0.0002806453162946483,
+      "method": "direct product traces on all ordered monomial pairs",
+      "pair_counts_by_overlap": [
+        162000,
+        1458000,
+        1458000,
+        162000
+      ],
+      "direct_B_0_to_3": [
+        -5.9246609425718875e-27,
+        5.034327274577955e-25,
+        1.5408151324376704e-05,
+        0.005474232963973569
+      ],
+      "first_direct": -6.405686663610647e-22,
+      "second_direct": 0.00028064531629464796,
+      "max_abs_residual": 6.071532165918825e-18,
+      "relative_first": null,
+      "relative_second": 1.1589740959872695e-15
+    },
+    {
+      "channel": "global",
+      "spectrum": "s",
+      "n": 6,
+      "overlap_probabilities": [
+        "1/20",
+        "9/20",
+        "9/20",
+        "1/20"
+      ],
+      "B_0_to_3": [
+        3.067374743778457e-09,
+        1.391675083387667e-07,
+        1.5818256745102788e-05,
+        0.005482102042774214
+      ],
+      "first_contracted": 5.5383885235494786e-05,
+      "second_by_overlaps": 0.0002812860964214966,
+      "method": "direct product traces on all ordered monomial pairs",
+      "pair_counts_by_overlap": [
+        162000,
+        1458000,
+        1458000,
+        162000
+      ],
+      "direct_B_0_to_3": [
+        3.067374743778472e-09,
+        1.3916750833876676e-07,
+        1.581825674510278e-05,
+        0.005482102042774207
+      ],
+      "first_direct": 5.538388523549489e-05,
+      "second_direct": 0.0002812860964214962,
+      "max_abs_residual": 6.938893903907228e-18,
+      "relative_first": 1.8352622471016857e-15,
+      "relative_second": 1.3490562285073057e-15
+    }
+  ]
+}

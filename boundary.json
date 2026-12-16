@@ -1,0 +1,122 @@
+{
+  "certificate": {
+    "q_star": [
+      "87556593079/250000000000",
+      "350226372317/1000000000000"
+    ],
+    "q_H": [
+      "373806916723/500000000000",
+      "747613833447/1000000000000"
+    ],
+    "alpha_star": [
+      ".08839",
+      ".08840"
+    ],
+    "proof": "Rational log series with explicit remainder and monotonicity."
+  },
+  "illustrations": {
+    "q_star": 0.3502263723165,
+    "q_H": 0.7476138334465,
+    "alpha_star": 0.08839514386617243,
+    "majorant_comparisons": 17580,
+    "note": "Rows q_star and q_H denote symbolic boundaries. Their q entries are rounded interval midpoints.",
+    "examples": [
+      {
+        "q": 0.1,
+        "point": "fixed",
+        "matched_bounds": true,
+        "local_upper_base": 3.0048326072051172,
+        "polynomial_power": 1.097330699745357,
+        "global_base": 1.9997000674831296,
+        "base_ratio": 1.5026416491484504,
+        "entropy": 1.9795858105179467,
+        "uncapped_b_over_R4": 1.0628529212887694,
+        "sufficient_stop_order": 4
+      },
+      {
+        "q": 0.2,
+        "point": "fixed",
+        "matched_bounds": true,
+        "local_upper_base": 2.6582823262110704,
+        "polynomial_power": 0.7670012439590587,
+        "global_base": 1.9952172111690554,
+        "base_ratio": 1.3323272831299937,
+        "entropy": 1.9219280948873623,
+        "uncapped_b_over_R4": 0.9469051832944797,
+        "sufficient_stop_order": 4
+      },
+      {
+        "q": 0.25,
+        "point": "fixed",
+        "matched_bounds": true,
+        "local_upper_base": 2.555455688826465,
+        "polynomial_power": 0.6606589115725965,
+        "global_base": 1.9883832512038402,
+        "base_ratio": 1.285192724933334,
+        "entropy": 1.8802408149441479,
+        "uncapped_b_over_R4": 0.9202929480540568,
+        "sufficient_stop_order": 4
+      },
+      {
+        "q": 0.3502263723165,
+        "point": "q_star",
+        "matched_bounds": true,
+        "local_upper_base": 2.407601993999429,
+        "polynomial_power": 0.0,
+        "global_base": 1.9563372796028877,
+        "base_ratio": 1.2306681568160591,
+        "entropy": 1.771936903442743,
+        "uncapped_b_over_R4": 0.9123705996666603,
+        "sufficient_stop_order": 4
+      },
+      {
+        "q": 0.4,
+        "point": "fixed",
+        "matched_bounds": true,
+        "local_upper_base": 2.336118421418871,
+        "polynomial_power": 0.0,
+        "global_base": 1.9273583612292493,
+        "base_ratio": 1.2120830606348258,
+        "entropy": 1.7060075793123284,
+        "uncapped_b_over_R4": 0.9249597408503717,
+        "sufficient_stop_order": 5
+      },
+      {
+        "q": 0.5,
+        "point": "fixed",
+        "matched_bounds": true,
+        "local_upper_base": 2.129763421488931,
+        "polynomial_power": 0.0,
+        "global_base": 1.835325870964494,
+        "base_ratio": 1.160427940989959,
+        "entropy": 1.5487949406953985,
+        "uncapped_b_over_R4": 0.954501782672231,
+        "sufficient_stop_order": 10
+      },
+      {
+        "q": 0.7476138334465,
+        "point": "q_H",
+        "matched_bounds": true,
+        "local_upper_base": 1.487706684739609,
+        "polynomial_power": 0.0,
+        "global_base": 1.4369550373802478,
+        "base_ratio": 1.0353188833603924,
+        "entropy": 1.0,
+        "uncapped_b_over_R4": 0.9961156294375372,
+        "sufficient_stop_order": 156
+      },
+      {
+        "q": 0.8,
+        "point": "fixed",
+        "matched_bounds": false,
+        "local_upper_base": 1.3673055325291137,
+        "polynomial_power": 0.0,
+        "global_base": 1.3396595553856083,
+        "base_ratio": 1.0206365692181756,
+        "entropy": 0.8475846798245736,
+        "uncapped_b_over_R4": 0.9983059468879238,
+        "sufficient_stop_order": 371
+      }
+    ]
+  }
+}

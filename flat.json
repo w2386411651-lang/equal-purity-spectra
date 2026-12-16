@@ -1,0 +1,1854 @@
+{
+  "scope": "Finite dense matrix identities and sampled inputs only. No asymptotic or hardware validation.",
+  "cutoff": "For m=0 retain individual Pauli errors of probability at most 2^(-17k/16). For m=1 retain prefixes on k-m sites of probability at most 2^(-k-m) and all suffix errors. No renormalization.",
+  "reserved_grid": "Use k=3,4 and all five rates so that every prefix test has positive retained mass. The one-site reserve is a finite example only.",
+  "partial_transpose_bounds": "For m=0 use ((1+q)/2)^k + omitted mass. For m=1 use ((1+q)/2)^m, also checking the stronger bound multiplied by retained mass.",
+  "root_order": [
+    "sqrt(D sum w^2) horizontal",
+    "sqrt(D sum w^2) vertical",
+    "D max w",
+    "norm of input-partial-transposed Choi"
+  ],
+  "gaussian_deviation": "Operator norm of clipped channel on gg* minus retained mass times I.",
+  "finite_bound": "Upper probability bound for Gaussian deviation at least half of retained mass. A value of 1 is inconclusive.",
+  "spike": "D times largest full-output eigenvalue is at least ((1+3q)/2)^k. For q>1/3 a matching two-sided flatness assertion fails.",
+  "seed": 20261212,
+  "draws_per_size_shared_across_rates": 12,
+  "cases": 30,
+  "tolerance": 1e-11,
+  "reserved_cases": 10,
+  "largest_absolute_residual": 1.5959455978986625e-15,
+  "inconclusive_markov_cases": 30,
+  "grid": [
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 4,
+      "retained_mass": 1.0,
+      "omitted_mass": 0.0,
+      "variance_roots": [
+        0.770551750371122,
+        0.770551750371122,
+        0.875,
+        0.625
+      ],
+      "independent_roots": [
+        0.770551750371122,
+        0.770551750371122,
+        0.875,
+        0.625
+      ],
+      "partial_transpose_upper_bound": 0.625,
+      "identity_spike_lower_bound": 0.875,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 0.0,
+        "partial_transpose_spectrum": 2.7755575615628914e-17,
+        "roots": 0.0,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 4.650316580286551e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.7499999999999997,
+          0.7500000000000004
+        ],
+        "D_lambda_max_full": [
+          1.2499999999999996,
+          1.2500000000000007
+        ],
+        "D_lambda_min_clipped": [
+          0.7499999999999997,
+          0.7500000000000004
+        ],
+        "gaussian_deviation": [
+          0.47104157595699725,
+          2.4852060515327765
+        ]
+      },
+      "gaussian_moment_order": 2,
+      "gaussian_Lp_bound": 24.24871130596428,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 3,
+      "retained_mass": 0.44999999999999996,
+      "omitted_mass": 0.55,
+      "variance_roots": [
+        0.36742346141747667,
+        0.3674234614174767,
+        0.3,
+        0.45
+      ],
+      "independent_roots": [
+        0.36742346141747667,
+        0.36742346141747667,
+        0.3,
+        0.44999999999999996
+      ],
+      "partial_transpose_upper_bound": 1.25,
+      "identity_spike_lower_bound": 1.1,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 1.6653345369377348e-16,
+        "partial_transpose_spectrum": 2.7755575615628914e-17,
+        "roots": 5.551115123125783e-17,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 2.2213079266437537e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.5999999999999994,
+          0.6000000000000003
+        ],
+        "D_lambda_max_full": [
+          1.3999999999999997,
+          1.4000000000000004
+        ],
+        "D_lambda_min_clipped": [
+          0.2999999999999998,
+          0.3000000000000002
+        ],
+        "gaussian_deviation": [
+          0.24827544511451444,
+          1.222898904735733
+        ]
+      },
+      "gaussian_moment_order": 2,
+      "gaussian_Lp_bound": 12.470765814495914,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 3,
+      "retained_mass": 0.3375,
+      "omitted_mass": 0.6625,
+      "variance_roots": [
+        0.27556759606310754,
+        0.27556759606310754,
+        0.225,
+        0.3375
+      ],
+      "independent_roots": [
+        0.27556759606310754,
+        0.27556759606310754,
+        0.225,
+        0.3375
+      ],
+      "partial_transpose_upper_bound": 1.4375,
+      "identity_spike_lower_bound": 1.325,
+      "residuals": {
+        "horizontal_left": 1.3877787807814457e-17,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 1.3877787807814457e-17,
+        "choi_spectrum": 5.551115123125783e-17,
+        "partial_transpose_spectrum": 1.3877787807814457e-17,
+        "roots": 0.0,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.1162451852743636e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.44999999999999973,
+          0.4500000000000005
+        ],
+        "D_lambda_max_full": [
+          1.549999999999999,
+          1.5500000000000005
+        ],
+        "D_lambda_min_clipped": [
+          0.22499999999999987,
+          0.22500000000000006
+        ],
+        "gaussian_deviation": [
+          0.18620658383588587,
+          0.9171741785517996
+        ]
+      },
+      "gaussian_moment_order": 2,
+      "gaussian_Lp_bound": 9.353074360871938,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 3,
+      "retained_mass": 0.22499999999999998,
+      "omitted_mass": 0.775,
+      "variance_roots": [
+        0.18371173070873834,
+        0.18371173070873836,
+        0.15,
+        0.225
+      ],
+      "independent_roots": [
+        0.18371173070873834,
+        0.18371173070873834,
+        0.15,
+        0.22499999999999998
+      ],
+      "partial_transpose_upper_bound": 1.625,
+      "identity_spike_lower_bound": 1.55,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 6.938893903907228e-18,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 8.326672684688674e-17,
+        "partial_transpose_spectrum": 1.3877787807814457e-17,
+        "roots": 2.7755575615628914e-17,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 1.1106539633218768e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.2999999999999996,
+          0.3000000000000001
+        ],
+        "D_lambda_max_full": [
+          1.6999999999999995,
+          1.7000000000000004
+        ],
+        "D_lambda_min_clipped": [
+          0.1499999999999999,
+          0.1500000000000001
+        ],
+        "gaussian_deviation": [
+          0.12413772255725722,
+          0.6114494523678665
+        ]
+      },
+      "gaussian_moment_order": 2,
+      "gaussian_Lp_bound": 6.235382907247957,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 1,
+      "D": 2,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 3,
+      "retained_mass": 0.15000000000000002,
+      "omitted_mass": 0.85,
+      "variance_roots": [
+        0.12247448713915891,
+        0.12247448713915891,
+        0.1,
+        0.15000000000000002
+      ],
+      "independent_roots": [
+        0.12247448713915891,
+        0.12247448713915891,
+        0.1,
+        0.15000000000000002
+      ],
+      "partial_transpose_upper_bound": 1.75,
+      "identity_spike_lower_bound": 1.7,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 2.7755575615628914e-17,
+        "partial_transpose_spectrum": 0.0,
+        "roots": 0.0,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.4868362009451756e-17
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.19999999999999948,
+          0.2000000000000002
+        ],
+        "D_lambda_max_full": [
+          1.7999999999999996,
+          1.8000000000000007
+        ],
+        "D_lambda_min_clipped": [
+          0.09999999999999998,
+          0.10000000000000005
+        ],
+        "gaussian_deviation": [
+          0.08275848170483815,
+          0.4076329682452442
+        ]
+      },
+      "gaussian_moment_order": 2,
+      "gaussian_Lp_bound": 4.156921938165306,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 16,
+      "retained_mass": 1.0,
+      "omitted_mass": 0.0,
+      "variance_roots": [
+        0.59375,
+        0.59375,
+        0.765625,
+        0.3906250000000001
+      ],
+      "independent_roots": [
+        0.59375,
+        0.59375,
+        0.765625,
+        0.390625
+      ],
+      "partial_transpose_upper_bound": 0.390625,
+      "identity_spike_lower_bound": 0.765625,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 1.6653345369377348e-16,
+        "partial_transpose_spectrum": 1.6653345369377348e-16,
+        "roots": 1.1102230246251565e-16,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 4.518280359883027e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.563479675787127,
+          0.7945421337511034
+        ],
+        "D_lambda_max_full": [
+          1.330457866248896,
+          1.5615203242128726
+        ],
+        "D_lambda_min_clipped": [
+          0.563479675787127,
+          0.7945421337511034
+        ],
+        "gaussian_deviation": [
+          0.3826222344742235,
+          2.0186311242035875
+        ]
+      },
+      "gaussian_moment_order": 4,
+      "gaussian_Lp_bound": 18.31802256995995,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 15,
+      "retained_mass": 0.6975,
+      "omitted_mass": 0.3025,
+      "variance_roots": [
+        0.42611618134025375,
+        0.42611618134025375,
+        0.33000000000000007,
+        0.29250000000000004
+      ],
+      "independent_roots": [
+        0.42611618134025375,
+        0.42611618134025375,
+        0.33,
+        0.29250000000000004
+      ],
+      "partial_transpose_upper_bound": 0.7925,
+      "identity_spike_lower_bound": 1.21,
+      "residuals": {
+        "horizontal_left": 2.7755575615628914e-17,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 8.673617379884035e-19,
+        "horizontal_right": 6.938893903907228e-18,
+        "choi_spectrum": 1.1102230246251565e-16,
+        "partial_transpose_spectrum": 8.326672684688674e-17,
+        "roots": 5.551115123125783e-17,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "quadratic_form": 2.2996866065410474e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.36140431986124666,
+          0.679109970215775
+        ],
+        "D_lambda_max_full": [
+          1.6408900297842246,
+          1.9585956801387536
+        ],
+        "D_lambda_min_clipped": [
+          0.28878474382816577,
+          0.35953799106408596
+        ],
+        "gaussian_deviation": [
+          0.3514869036036175,
+          0.9413285515561942
+        ]
+      },
+      "gaussian_moment_order": 4,
+      "gaussian_Lp_bound": 10.195076998812624,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 15,
+      "retained_mass": 0.56109375,
+      "omitted_mass": 0.43890625,
+      "variance_roots": [
+        0.3729400452401833,
+        0.37294004524018337,
+        0.29812500000000003,
+        0.3332812499999999
+      ],
+      "independent_roots": [
+        0.3729400452401833,
+        0.3729400452401833,
+        0.298125,
+        0.33328125
+      ],
+      "partial_transpose_upper_bound": 1.03953125,
+      "identity_spike_lower_bound": 1.755625,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 3.2526065174565133e-19,
+        "horizontal_right": 6.938893903907228e-18,
+        "choi_spectrum": 2.220446049250313e-16,
+        "partial_transpose_spectrum": 1.3877787807814457e-16,
+        "roots": 5.551115123125783e-17,
+        "partial_trace": 1.1102230246251565e-16,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 2.2210060791626986e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.20410313057998314,
+          0.548633941295841
+        ],
+        "D_lambda_max_full": [
+          2.056366058704159,
+          2.400896869420016
+        ],
+        "D_lambda_min_clipped": [
+          0.16311479971451925,
+          0.20226463815038406
+        ],
+        "gaussian_deviation": [
+          0.3664377874109629,
+          0.799719243702911
+        ]
+      },
+      "gaussian_moment_order": 4,
+      "gaussian_Lp_bound": 8.92280707389592,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 15,
+      "retained_mass": 0.39937500000000004,
+      "omitted_mass": 0.600625,
+      "variance_roots": [
+        0.28674629465783863,
+        0.28674629465783863,
+        0.2325000000000001,
+        0.2981250000000001
+      ],
+      "independent_roots": [
+        0.28674629465783863,
+        0.28674629465783863,
+        0.2325,
+        0.29812500000000003
+      ],
+      "partial_transpose_upper_bound": 1.323125,
+      "identity_spike_lower_bound": 2.4025,
+      "residuals": {
+        "horizontal_left": 1.3877787807814457e-17,
+        "vertical_right": 0.0,
+        "vertical_left": 3.469446951953614e-18,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 1.1102230246251565e-16,
+        "partial_transpose_spectrum": 6.938893903907228e-17,
+        "roots": 8.326672684688674e-17,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 3.3310756248777615e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.09149157481523662,
+          0.3945593689869098
+        ],
+        "D_lambda_max_full": [
+          2.5854406310130895,
+          2.8885084251847637
+        ],
+        "D_lambda_min_clipped": [
+          0.07267934182812687,
+          0.0899007497373288
+        ],
+        "gaussian_deviation": [
+          0.3128560852869655,
+          0.5956280491591179
+        ]
+      },
+      "gaussian_moment_order": 4,
+      "gaussian_Lp_bound": 7.132813686425222,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 2,
+      "D": 4,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 15,
+      "retained_mass": 0.2775,
+      "omitted_mass": 0.7225,
+      "variance_roots": [
+        0.20874625745148107,
+        0.20874625745148104,
+        0.17000000000000007,
+        0.2325
+      ],
+      "independent_roots": [
+        0.20874625745148104,
+        0.20874625745148104,
+        0.17,
+        0.23249999999999998
+      ],
+      "partial_transpose_upper_bound": 1.5325000000000002,
+      "identity_spike_lower_bound": 2.89,
+      "residuals": {
+        "horizontal_left": 6.938893903907228e-18,
+        "vertical_right": 0.0,
+        "vertical_left": 1.734723475976807e-18,
+        "horizontal_right": 1.734723475976807e-18,
+        "choi_spectrum": 1.1102230246251565e-16,
+        "partial_transpose_spectrum": 1.1102230246251565e-16,
+        "roots": 5.551115123125783e-17,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.1857187100668868e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.04120309857535418,
+          0.2764404434951212
+        ],
+        "D_lambda_max_full": [
+          3.0035595565048796,
+          3.2387969014246467
+        ],
+        "D_lambda_min_clipped": [
+          0.03234083290998495,
+          0.03995690039187955
+        ],
+        "gaussian_deviation": [
+          0.2390461754512287,
+          0.4248550935240832
+        ]
+      },
+      "gaussian_moment_order": 4,
+      "gaussian_Lp_bound": 5.56269746614294,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 64,
+      "retained_mass": 1.0,
+      "omitted_mass": 0.0,
+      "variance_roots": [
+        0.4575151017828537,
+        0.4575151017828537,
+        0.669921875,
+        0.2441406250000001
+      ],
+      "independent_roots": [
+        0.4575151017828537,
+        0.4575151017828537,
+        0.669921875,
+        0.244140625
+      ],
+      "partial_transpose_upper_bound": 0.244140625,
+      "identity_spike_lower_bound": 0.669921875,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 4.440892098500626e-16,
+        "partial_transpose_spectrum": 2.220446049250313e-16,
+        "roots": 1.1102230246251565e-16,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.1110033759434665e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.5588021645148967,
+          0.7900557046359155
+        ],
+        "D_lambda_max_full": [
+          1.353965971101345,
+          1.7851354900485614
+        ],
+        "D_lambda_min_clipped": [
+          0.5588021645148967,
+          0.7900557046359155
+        ],
+        "gaussian_deviation": [
+          0.29677739943657255,
+          1.798904194098776
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 17.696266349544636,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 2.0,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 36,
+      "retained_mass": 0.31640625,
+      "omitted_mass": 0.68359375,
+      "variance_roots": [
+        0.16253825984390857,
+        0.16253825984390857,
+        0.12304687500000003,
+        0.19775390625000003
+      ],
+      "independent_roots": [
+        0.16253825984390857,
+        0.16253825984390857,
+        0.123046875,
+        0.19775390625
+      ],
+      "partial_transpose_upper_bound": 0.625,
+      "identity_spike_lower_bound": 0.669921875,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 1.1102230246251565e-16,
+        "partial_transpose_spectrum": 9.71445146547012e-17,
+        "roots": 2.7755575615628914e-17,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "reserved_weights": 0.0,
+        "reserved_partial_transpose_product": 0.0,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.67184959354316e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.5588021645148967,
+          0.7900557046359155
+        ],
+        "D_lambda_max_full": [
+          1.353965971101345,
+          1.7851354900485614
+        ],
+        "D_lambda_min_clipped": [
+          0.15625184578698645,
+          0.2316919656415261
+        ],
+        "gaussian_deviation": [
+          0.12704795888994047,
+          0.6796401501155434
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 5.2237520929778265,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 63,
+      "retained_mass": 0.8336250000000001,
+      "omitted_mass": 0.166375,
+      "variance_roots": [
+        0.4286943841479615,
+        0.4286943841479615,
+        0.3630000000000001,
+        0.17662500000000017
+      ],
+      "independent_roots": [
+        0.4286943841479615,
+        0.4286943841479615,
+        0.363,
+        0.17662499999999998
+      ],
+      "partial_transpose_upper_bound": 0.509375,
+      "identity_spike_lower_bound": 1.331,
+      "residuals": {
+        "horizontal_left": 2.7755575615628914e-17,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 6.938893903907228e-18,
+        "horizontal_right": 6.938893903907228e-18,
+        "choi_spectrum": 5.551115123125783e-16,
+        "partial_transpose_spectrum": 2.220446049250313e-16,
+        "roots": 1.942890293094024e-16,
+        "partial_trace": 2.220446049250313e-16,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "quadratic_form": 8.886119947416683e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.3970748206313648,
+          0.6432357613214881
+        ],
+        "D_lambda_max_full": [
+          1.8731433561216624,
+          2.4774898961712943
+        ],
+        "D_lambda_min_clipped": [
+          0.29792980841553435,
+          0.46816409802924674
+        ],
+        "gaussian_deviation": [
+          0.45259681523429307,
+          1.2613066307718657
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 11.324141347730036,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 2.0,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 36,
+      "retained_mass": 0.2025,
+      "omitted_mass": 0.7975000000000001,
+      "variance_roots": [
+        0.11613139110507548,
+        0.11613139110507548,
+        0.09900000000000005,
+        0.14175000000000007
+      ],
+      "independent_roots": [
+        0.11613139110507546,
+        0.11613139110507546,
+        0.099,
+        0.14175
+      ],
+      "partial_transpose_upper_bound": 0.7,
+      "identity_spike_lower_bound": 1.331,
+      "residuals": {
+        "horizontal_left": 1.734723475976807e-18,
+        "vertical_right": 1.734723475976807e-18,
+        "vertical_left": 2.168404344971009e-19,
+        "horizontal_right": 4.336808689942018e-19,
+        "choi_spectrum": 1.0061396160665481e-16,
+        "partial_transpose_spectrum": 8.326672684688674e-17,
+        "roots": 8.326672684688674e-17,
+        "partial_trace": 2.7755575615628914e-17,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "reserved_weights": 0.0,
+        "reserved_partial_transpose_product": 2.7755575615628914e-17,
+        "reserved_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 1.6653472423834765e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.3970748206313648,
+          0.6432357613214881
+        ],
+        "D_lambda_max_full": [
+          1.8731433561216624,
+          2.4774898961712943
+        ],
+        "D_lambda_min_clipped": [
+          0.08832858214437721,
+          0.13300604618639192
+        ],
+        "gaussian_deviation": [
+          0.10664072410283004,
+          0.5056152404320344
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 3.7443855002465054,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 63,
+      "retained_mass": 0.709224609375,
+      "omitted_mass": 0.290775390625,
+      "variance_roots": [
+        0.4372249232539292,
+        0.4372249232539292,
+        0.3950156250000001,
+        0.25644726562500003
+      ],
+      "independent_roots": [
+        0.4372249232539292,
+        0.4372249232539292,
+        0.395015625,
+        0.2564472656249999
+      ],
+      "partial_transpose_upper_bound": 0.7562597656250001,
+      "identity_spike_lower_bound": 2.326203125,
+      "residuals": {
+        "horizontal_left": 5.551115123125783e-17,
+        "vertical_right": 5.551115123125783e-17,
+        "vertical_left": 2.0816681711721685e-17,
+        "horizontal_right": 6.938893903907228e-18,
+        "choi_spectrum": 2.7755575615628914e-16,
+        "partial_transpose_spectrum": 3.3306690738754696e-16,
+        "roots": 1.1102230246251565e-16,
+        "partial_trace": 1.1102230246251565e-16,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "quadratic_form": 6.66169953867201e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.2502388670457913,
+          0.4812837671174565
+        ],
+        "D_lambda_max_full": [
+          2.718952358978924,
+          3.386557524363401
+        ],
+        "D_lambda_min_clipped": [
+          0.16046779118567825,
+          0.2953036902721831
+        ],
+        "gaussian_deviation": [
+          0.47658480346567006,
+          1.3587121927305867
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 11.549479103904083,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 2.0,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 36,
+      "retained_mass": 0.11390624999999999,
+      "omitted_mass": 0.88609375,
+      "variance_roots": [
+        0.07416065736349657,
+        0.07416065736349657,
+        0.06707812500000003,
+        0.08827734375
+      ],
+      "independent_roots": [
+        0.07416065736349657,
+        0.07416065736349657,
+        0.067078125,
+        0.08827734375
+      ],
+      "partial_transpose_upper_bound": 0.775,
+      "identity_spike_lower_bound": 2.326203125,
+      "residuals": {
+        "horizontal_left": 8.673617379884035e-19,
+        "vertical_right": 8.673617379884035e-19,
+        "vertical_left": 0.0,
+        "horizontal_right": 2.168404344971009e-19,
+        "choi_spectrum": 4.163336342344337e-17,
+        "partial_transpose_spectrum": 4.163336342344337e-17,
+        "roots": 2.7755575615628914e-17,
+        "partial_trace": 2.7755575615628914e-17,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "reserved_weights": 2.168404344971009e-19,
+        "reserved_partial_transpose_product": 1.3877787807814457e-17,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.1111564860282647e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.2502388670457913,
+          0.4812837671174565
+        ],
+        "D_lambda_max_full": [
+          2.718952358978924,
+          3.386557524363401
+        ],
+        "D_lambda_min_clipped": [
+          0.0399693470770826,
+          0.060532819925220284
+        ],
+        "gaussian_deviation": [
+          0.07430617826414368,
+          0.32415795441988726
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 2.3318829343053014,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 63,
+      "retained_mass": 0.534515625,
+      "omitted_mass": 0.465484375,
+      "variance_roots": [
+        0.38761739905075854,
+        0.38761739905075854,
+        0.36037500000000017,
+        0.2991093750000002
+      ],
+      "independent_roots": [
+        0.38761739905075854,
+        0.38761739905075854,
+        0.360375,
+        0.29910937499999996
+      ],
+      "partial_transpose_upper_bound": 1.079609375,
+      "identity_spike_lower_bound": 3.723875,
+      "residuals": {
+        "horizontal_left": 2.7755575615628914e-17,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 6.938893903907228e-18,
+        "horizontal_right": 6.938893903907228e-18,
+        "choi_spectrum": 3.885780586188048e-16,
+        "partial_transpose_spectrum": 1.942890293094024e-16,
+        "roots": 2.220446049250313e-16,
+        "partial_trace": 1.1102230246251565e-16,
+        "full_partial_transpose_norm": 2.220446049250313e-16,
+        "quadratic_form": 5.551268010467371e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.1302197160813625,
+          0.31349244604984017
+        ],
+        "D_lambda_max_full": [
+          3.9621291249297412,
+          4.5679361687846125
+        ],
+        "D_lambda_min_clipped": [
+          0.06901256438085718,
+          0.14492396507409763
+        ],
+        "gaussian_deviation": [
+          0.4335618593883828,
+          1.2326916448741405
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 10.239075616570892,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 2.0,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 60,
+      "retained_mass": 0.39937500000000004,
+      "omitted_mass": 0.6006250000000001,
+      "variance_roots": [
+        0.31866274541041034,
+        0.31866274541041034,
+        0.36037500000000017,
+        0.25340625000000006
+      ],
+      "independent_roots": [
+        0.31866274541041034,
+        0.31866274541041034,
+        0.360375,
+        0.25340625
+      ],
+      "partial_transpose_upper_bound": 0.85,
+      "identity_spike_lower_bound": 3.723875,
+      "residuals": {
+        "horizontal_left": 1.3877787807814457e-17,
+        "vertical_right": 2.7755575615628914e-17,
+        "vertical_left": 6.938893903907228e-18,
+        "horizontal_right": 1.734723475976807e-18,
+        "choi_spectrum": 1.1796119636642288e-16,
+        "partial_transpose_spectrum": 2.0816681711721685e-16,
+        "roots": 1.6653345369377348e-16,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 2.220446049250313e-16,
+        "reserved_weights": 6.938893903907228e-18,
+        "reserved_partial_transpose_product": 8.326672684688674e-17,
+        "reserved_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 4.445768331151997e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.1302197160813625,
+          0.31349244604984017
+        ],
+        "D_lambda_max_full": [
+          3.9621291249297412,
+          4.5679361687846125
+        ],
+        "D_lambda_min_clipped": [
+          0.04616971901549196,
+          0.12949341984273513
+        ],
+        "gaussian_deviation": [
+          0.30126473199878123,
+          0.8667257259016554
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 9.519456258563206,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 63,
+      "retained_mass": 0.38587499999999997,
+      "omitted_mass": 0.614125,
+      "variance_roots": [
+        0.30812314908166183,
+        0.3081231490816618,
+        0.28900000000000015,
+        0.27112499999999995
+      ],
+      "independent_roots": [
+        0.3081231490816618,
+        0.3081231490816618,
+        0.289,
+        0.27112500000000006
+      ],
+      "partial_transpose_upper_bound": 1.3431250000000001,
+      "identity_spike_lower_bound": 4.913,
+      "residuals": {
+        "horizontal_left": 1.3877787807814457e-17,
+        "vertical_right": 0.0,
+        "vertical_left": 6.938893903907228e-18,
+        "horizontal_right": 3.469446951953614e-18,
+        "choi_spectrum": 3.3306690738754696e-16,
+        "partial_transpose_spectrum": 2.220446049250313e-16,
+        "roots": 1.6653345369377348e-16,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 4.442111658486589e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.06736326188222269,
+          0.20325450835099929
+        ],
+        "D_lambda_max_full": [
+          5.058333908165578,
+          5.5377040936078945
+        ],
+        "D_lambda_min_clipped": [
+          0.030192705620681586,
+          0.06838942807206091
+        ],
+        "gaussian_deviation": [
+          0.33823505109045016,
+          0.9867107248792804
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 8.13920177574368,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 3,
+      "D": 8,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 2.0,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 60,
+      "retained_mass": 0.27749999999999997,
+      "omitted_mass": 0.7224999999999999,
+      "variance_roots": [
+        0.2522290625602054,
+        0.2522290625602054,
+        0.28900000000000003,
+        0.20925000000000002
+      ],
+      "independent_roots": [
+        0.2522290625602054,
+        0.2522290625602054,
+        0.289,
+        0.20925000000000007
+      ],
+      "partial_transpose_upper_bound": 0.9,
+      "identity_spike_lower_bound": 4.913,
+      "residuals": {
+        "horizontal_left": 1.3877787807814457e-17,
+        "vertical_right": 1.3877787807814457e-17,
+        "vertical_left": 3.469446951953614e-18,
+        "horizontal_right": 3.469446951953614e-18,
+        "choi_spectrum": 2.7755575615628914e-16,
+        "partial_transpose_spectrum": 3.0531133177191805e-16,
+        "roots": 5.551115123125783e-17,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 0.0,
+        "reserved_weights": 6.938893903907228e-18,
+        "reserved_partial_transpose_product": 1.1102230246251565e-16,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 3.3333812984428773e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.06736326188222269,
+          0.20325450835099929
+        ],
+        "D_lambda_max_full": [
+          5.058333908165578,
+          5.5377040936078945
+        ],
+        "D_lambda_min_clipped": [
+          0.019002047566891174,
+          0.06080631185799752
+        ],
+        "gaussian_deviation": [
+          0.24028989084832017,
+          0.6887114509259542
+        ]
+      },
+      "gaussian_moment_order": 6,
+      "gaussian_Lp_bound": 7.634055799444375,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 256,
+      "retained_mass": 1.0,
+      "omitted_mass": 0.0,
+      "variance_roots": [
+        0.3525390625,
+        0.3525390625,
+        0.586181640625,
+        0.15258789062500014
+      ],
+      "independent_roots": [
+        0.3525390625,
+        0.3525390625,
+        0.586181640625,
+        0.152587890625
+      ],
+      "partial_transpose_upper_bound": 0.152587890625,
+      "identity_spike_lower_bound": 0.586181640625,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 4.440892098500626e-16,
+        "partial_transpose_spectrum": 3.0531133177191805e-16,
+        "roots": 1.3877787807814457e-16,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.110280282575898e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.5822373398773324,
+          0.7787341485720015
+        ],
+        "D_lambda_max_full": [
+          1.436882283348338,
+          1.8039274136215828
+        ],
+        "D_lambda_min_clipped": [
+          0.5822373398773324,
+          0.7787341485720015
+        ],
+        "gaussian_deviation": [
+          0.42704987022139407,
+          1.3070881580092504
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 17.588897724933243,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.25,
+      "entropy_bits": 1.8802408149441479,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 1.6666666666666667,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 216,
+      "retained_mass": 0.59326171875,
+      "omitted_mass": 0.40673828125,
+      "variance_roots": [
+        0.18950699502419746,
+        0.18950699502419746,
+        0.10766601562500008,
+        0.14831542968750022
+      ],
+      "independent_roots": [
+        0.18950699502419746,
+        0.18950699502419746,
+        0.107666015625,
+        0.1483154296875
+      ],
+      "partial_transpose_upper_bound": 0.625,
+      "identity_spike_lower_bound": 0.586181640625,
+      "residuals": {
+        "horizontal_left": 0.0,
+        "vertical_right": 0.0,
+        "vertical_left": 0.0,
+        "horizontal_right": 0.0,
+        "choi_spectrum": 1.5959455978986625e-16,
+        "partial_transpose_spectrum": 1.5265566588595902e-16,
+        "roots": 2.220446049250313e-16,
+        "partial_trace": 0.0,
+        "full_partial_transpose_norm": 0.0,
+        "reserved_weights": 0.0,
+        "reserved_partial_transpose_product": 0.0,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 4.441249955502383e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.5822373398773324,
+          0.7787341485720015
+        ],
+        "D_lambda_max_full": [
+          1.436882283348338,
+          1.8039274136215828
+        ],
+        "D_lambda_min_clipped": [
+          0.28746241388037497,
+          0.40135212191157466
+        ],
+        "gaussian_deviation": [
+          0.18982751860806724,
+          0.4078519674854597
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 5.68632472024557,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 255,
+      "retained_mass": 0.90849375,
+      "omitted_mass": 0.09150625,
+      "variance_roots": [
+        0.40729775272520224,
+        0.40729775272520224,
+        0.3993000000000002,
+        0.14859375000000014
+      ],
+      "independent_roots": [
+        0.4072977527252023,
+        0.4072977527252023,
+        0.3993,
+        0.14859375000000002
+      ],
+      "partial_transpose_upper_bound": 0.33160625,
+      "identity_spike_lower_bound": 1.4641,
+      "residuals": {
+        "horizontal_left": 8.326672684688674e-17,
+        "vertical_right": 1.1102230246251565e-16,
+        "vertical_left": 2.0816681711721685e-17,
+        "horizontal_right": 1.734723475976807e-18,
+        "choi_spectrum": 6.106226635438361e-16,
+        "partial_transpose_spectrum": 3.885780586188048e-16,
+        "roots": 2.220446049250313e-16,
+        "partial_trace": 2.220446049250313e-16,
+        "full_partial_transpose_norm": 8.326672684688674e-17,
+        "quadratic_form": 1.1102233634382837e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.38808196347683527,
+          0.6194727390726391
+        ],
+        "D_lambda_max_full": [
+          2.191747459083723,
+          2.731538872751846
+        ],
+        "D_lambda_min_clipped": [
+          0.38517480291863365,
+          0.5168316179456947
+        ],
+        "gaussian_deviation": [
+          0.5216655195659896,
+          1.3056726933937668
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 12.221328714151475,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.4,
+      "entropy_bits": 1.7060075793123284,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 1.6666666666666667,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 216,
+      "retained_mass": 0.4252499999999999,
+      "omitted_mass": 0.5747500000000001,
+      "variance_roots": [
+        0.16216866220080872,
+        0.1621686622008087,
+        0.10890000000000008,
+        0.17010000000000003
+      ],
+      "independent_roots": [
+        0.16216866220080867,
+        0.16216866220080867,
+        0.1089,
+        0.17009999999999992
+      ],
+      "partial_transpose_upper_bound": 0.7,
+      "identity_spike_lower_bound": 1.4641,
+      "residuals": {
+        "horizontal_left": 1.0408340855860843e-17,
+        "vertical_right": 6.938893903907228e-18,
+        "vertical_left": 8.673617379884035e-19,
+        "horizontal_right": 1.3010426069826053e-18,
+        "choi_spectrum": 1.8041124150158794e-16,
+        "partial_transpose_spectrum": 1.1102230246251565e-16,
+        "roots": 1.1102230246251565e-16,
+        "partial_trace": 2.220446049250313e-16,
+        "full_partial_transpose_norm": 8.326672684688674e-17,
+        "reserved_weights": 8.673617379884035e-19,
+        "reserved_partial_transpose_product": 9.71445146547012e-17,
+        "reserved_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 3.332504512059426e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.38808196347683527,
+          0.6194727390726391
+        ],
+        "D_lambda_max_full": [
+          2.191747459083723,
+          2.731538872751846
+        ],
+        "D_lambda_min_clipped": [
+          0.14444008761002666,
+          0.2284904994497563
+        ],
+        "gaussian_deviation": [
+          0.19579951101155646,
+          0.3568270073460479
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 5.1040006981814425,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 255,
+      "retained_mass": 0.8073613037109373,
+      "omitted_mass": 0.1926386962890625,
+      "variance_roots": [
+        0.4834134328901963,
+        0.48341343289019634,
+        0.5233957031250005,
+        0.1814820556640625
+      ],
+      "independent_roots": [
+        0.48341343289019617,
+        0.48341343289019617,
+        0.523395703125,
+        0.1814820556640627
+      ],
+      "partial_transpose_upper_bound": 0.5533890869140625,
+      "identity_spike_lower_bound": 3.082219140625,
+      "residuals": {
+        "horizontal_left": 1.1102230246251565e-16,
+        "vertical_right": 1.3877787807814457e-16,
+        "vertical_left": 2.7755575615628914e-17,
+        "horizontal_right": 3.469446951953614e-18,
+        "choi_spectrum": 9.992007221626409e-16,
+        "partial_transpose_spectrum": 7.771561172376096e-16,
+        "roots": 5.551115123125783e-16,
+        "partial_trace": 3.3306690738754696e-16,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "quadratic_form": 1.110418163866801e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.22888850666154079,
+          0.4277492103960584
+        ],
+        "D_lambda_max_full": [
+          3.630268757079816,
+          4.298143990597861
+        ],
+        "D_lambda_min_clipped": [
+          0.2241699949631388,
+          0.32845389343262454
+        ],
+        "gaussian_deviation": [
+          0.5641119060454969,
+          1.6134020788879122
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 15.70495023030669,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.55,
+      "entropy_bits": 1.4573311057524625,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 1.6666666666666667,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 216,
+      "retained_mass": 0.26483203125,
+      "omitted_mass": 0.7351679687499999,
+      "variance_roots": [
+        0.12206977113786208,
+        0.12206977113786208,
+        0.08887851562500008,
+        0.14565761718750003
+      ],
+      "independent_roots": [
+        0.12206977113786208,
+        0.12206977113786208,
+        0.088878515625,
+        0.14565761718750012
+      ],
+      "partial_transpose_upper_bound": 0.775,
+      "identity_spike_lower_bound": 3.082219140625,
+      "residuals": {
+        "horizontal_left": 3.469446951953614e-18,
+        "vertical_right": 3.469446951953614e-18,
+        "vertical_left": 8.673617379884035e-19,
+        "horizontal_right": 4.336808689942018e-19,
+        "choi_spectrum": 1.249000902703301e-16,
+        "partial_transpose_spectrum": 1.3877787807814457e-16,
+        "roots": 8.326672684688674e-17,
+        "partial_trace": 1.1102230246251565e-16,
+        "full_partial_transpose_norm": 5.551115123125783e-17,
+        "reserved_weights": 1.0842021724855044e-19,
+        "reserved_partial_transpose_product": 1.1102230246251565e-16,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 2.221283411729742e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.22888850666154079,
+          0.4277492103960584
+        ],
+        "D_lambda_max_full": [
+          3.630268757079816,
+          4.298143990597861
+        ],
+        "D_lambda_min_clipped": [
+          0.06040438853625707,
+          0.10615180957057355
+        ],
+        "gaussian_deviation": [
+          0.15838023856944844,
+          0.26642990532735633
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 4.370585419285398,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": true,
+      "retained_error_count": 255,
+      "retained_mass": 0.6392496093750001,
+      "omitted_mass": 0.360750390625,
+      "variance_roots": [
+        0.4940220554262316,
+        0.4940220554262316,
+        0.5585812500000005,
+        0.2692441406250001
+      ],
+      "independent_roots": [
+        0.49402205542623157,
+        0.49402205542623157,
+        0.55858125,
+        0.26924414062500013
+      ],
+      "partial_transpose_upper_bound": 0.882756640625,
+      "identity_spike_lower_bound": 5.77200625,
+      "residuals": {
+        "horizontal_left": 5.551115123125783e-17,
+        "vertical_right": 5.551115123125783e-17,
+        "vertical_left": 5.551115123125783e-17,
+        "horizontal_right": 3.469446951953614e-18,
+        "choi_spectrum": 1.5959455978986625e-15,
+        "partial_transpose_spectrum": 5.828670879282072e-16,
+        "roots": 4.440892098500626e-16,
+        "partial_trace": 2.220446049250313e-16,
+        "full_partial_transpose_norm": 0.0,
+        "quadratic_form": 1.3323763673789063e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.10789906557307735,
+          0.22920946513578755
+        ],
+        "D_lambda_max_full": [
+          6.1303830050261165,
+          6.7950059408215955
+        ],
+        "D_lambda_min_clipped": [
+          0.10325379014743528,
+          0.16372246943643673
+        ],
+        "gaussian_deviation": [
+          0.5633871038311157,
+          1.6578272305779844
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 16.760723633104433,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.7,
+      "entropy_bits": 1.1258093916752738,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 1.6666666666666667,
+      "entropy_above_one": true,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 216,
+      "retained_mass": 0.12909375000000003,
+      "omitted_mass": 0.87090625,
+      "variance_roots": [
+        0.0715333817670551,
+        0.0715333817670551,
+        0.054056250000000035,
+        0.09036562500000002
+      ],
+      "independent_roots": [
+        0.0715333817670551,
+        0.0715333817670551,
+        0.05405625,
+        0.09036562499999995
+      ],
+      "partial_transpose_upper_bound": 0.85,
+      "identity_spike_lower_bound": 5.77200625,
+      "residuals": {
+        "horizontal_left": 8.673617379884035e-19,
+        "vertical_right": 1.734723475976807e-18,
+        "vertical_left": 3.2526065174565133e-19,
+        "horizontal_right": 3.2526065174565133e-19,
+        "choi_spectrum": 1.1102230246251565e-16,
+        "partial_transpose_spectrum": 1.6653345369377348e-16,
+        "roots": 6.938893903907228e-17,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 0.0,
+        "reserved_weights": 4.336808689942018e-19,
+        "reserved_partial_transpose_product": 1.1102230246251565e-16,
+        "reserved_partial_transpose_norm": 1.1102230246251565e-16,
+        "quadratic_form": 2.220598509946676e-16
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.10789906557307735,
+          0.22920946513578755
+        ],
+        "D_lambda_max_full": [
+          6.1303830050261165,
+          6.7950059408215955
+        ],
+        "D_lambda_min_clipped": [
+          0.017931144867551096,
+          0.034547399115637874
+        ],
+        "gaussian_deviation": [
+          0.09465911059397224,
+          0.16543262864394018
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 2.711500370908891,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 0,
+      "prefix_threshold_bits_per_site": 1.0625,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 255,
+      "retained_mass": 0.4779937500000001,
+      "omitted_mass": 0.52200625,
+      "variance_roots": [
+        0.4288008388226404,
+        0.4288008388226404,
+        0.49130000000000035,
+        0.28190624999999975
+      ],
+      "independent_roots": [
+        0.42880083882264036,
+        0.42880083882264036,
+        0.4913,
+        0.2819062499999998
+      ],
+      "partial_transpose_upper_bound": 1.17810625,
+      "identity_spike_lower_bound": 8.3521,
+      "residuals": {
+        "horizontal_left": 5.551115123125783e-17,
+        "vertical_right": 8.326672684688674e-17,
+        "vertical_left": 1.3877787807814457e-17,
+        "horizontal_right": 5.204170427930421e-18,
+        "choi_spectrum": 8.118505867571457e-16,
+        "partial_transpose_spectrum": 6.106226635438361e-16,
+        "roots": 3.3306690738754696e-16,
+        "partial_trace": 5.551115123125783e-17,
+        "full_partial_transpose_norm": 2.220446049250313e-16,
+        "quadratic_form": 1.3323804742820779e-15
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.05041314713476281,
+          0.11433916646371878
+        ],
+        "D_lambda_max_full": [
+          8.58518241549922,
+          9.14150526673421
+        ],
+        "D_lambda_min_clipped": [
+          0.04725149914224216,
+          0.07829966454893045
+        ],
+        "gaussian_deviation": [
+          0.4452973608546936,
+          1.4331177889444677
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 14.741890317557576,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    },
+    {
+      "k": 4,
+      "D": 16,
+      "q": 0.8,
+      "entropy_bits": 0.847584679824574,
+      "reserved_sites": 1,
+      "prefix_threshold_bits_per_site": 1.6666666666666667,
+      "entropy_above_one": false,
+      "chosen_cutoff_below_entropy": false,
+      "retained_error_count": 216,
+      "retained_mass": 0.060750000000000005,
+      "omitted_mass": 0.9392500000000003,
+      "variance_roots": [
+        0.03780178567210814,
+        0.03780178567210814,
+        0.02890000000000002,
+        0.04859999999999998
+      ],
+      "independent_roots": [
+        0.03780178567210814,
+        0.03780178567210814,
+        0.0289,
+        0.048599999999999983
+      ],
+      "partial_transpose_upper_bound": 0.9,
+      "identity_spike_lower_bound": 8.3521,
+      "residuals": {
+        "horizontal_left": 6.505213034913027e-19,
+        "vertical_right": 2.168404344971009e-19,
+        "vertical_left": 5.421010862427522e-20,
+        "horizontal_right": 1.0842021724855044e-19,
+        "choi_spectrum": 4.85722573273506e-17,
+        "partial_transpose_spectrum": 6.938893903907228e-17,
+        "roots": 2.0816681711721685e-17,
+        "partial_trace": 1.3877787807814457e-17,
+        "full_partial_transpose_norm": 2.220446049250313e-16,
+        "reserved_weights": 2.168404344971009e-19,
+        "reserved_partial_transpose_product": 2.7755575615628914e-17,
+        "reserved_partial_transpose_norm": 0.0,
+        "quadratic_form": 5.551792708129603e-17
+      },
+      "sampled_ranges": {
+        "D_lambda_min_full": [
+          0.05041314713476281,
+          0.11433916646371878
+        ],
+        "D_lambda_max_full": [
+          8.58518241549922,
+          9.14150526673421
+        ],
+        "D_lambda_min_clipped": [
+          0.00534804503259781,
+          0.010880664348695892
+        ],
+        "gaussian_deviation": [
+          0.05334724778648774,
+          0.09081483481760458
+        ]
+      },
+      "gaussian_moment_order": 8,
+      "gaussian_Lp_bound": 1.4582859137661266,
+      "gaussian_markov_at_half_retained_mass": 1.0
+    }
+  ]
+}
